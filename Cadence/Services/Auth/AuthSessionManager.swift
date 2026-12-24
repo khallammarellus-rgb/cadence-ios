@@ -45,6 +45,8 @@ final class AuthSessionManager: NSObject, ObservableObject {
     static let shared = AuthSessionManager()
 
     private static let log = Logger(subsystem: "com.cadence.app", category: "Auth")
+    /// Set by Delete Account, cleared by the next sign-in: the sign-in screen shows `AccountDeletedNotice`.
+    nonisolated static let accountDeletedNoticeKey = "cadence.accountDeletedNotice"
 
     @Published private(set) var session: AuthSession?
     @Published private(set) var isSigningIn = false
@@ -125,6 +127,7 @@ final class AuthSessionManager: NSObject, ObservableObject {
         case .apple:
             let session = try await performNativeAppleSignIn()
             persist(session)
+            UserDefaults.standard.removeObject(forKey: Self.accountDeletedNoticeKey)
             self.session = session
             return session
         case .google, .microsoft:
@@ -186,14 +189,28 @@ final class AuthSessionManager: NSObject, ObservableObject {
         throw AuthSessionError.cloudAuthRetired
     }
 
-    /// Signs out and best-effort deletes **this user’s** CloudKit community data.
-    /// Does not throw on cloud failures — local wipe remains the caller’s job so the app always recovers to Sign In.
-    func deleteAccount() async throws {
-        await CommunityBackendProvider.prepare()
-        let result = await CommunityBackendProvider.current.deleteUserCommunityData()
-        if !result.errors.isEmpty {
+    /// Delete Account: deletes **this user’s** CloudKit community data. False if any of it failed, so the
+    /// caller can offer a retry. Signing out and the local wipe are the caller’s job.
+    func deleteCloudAccountData() async -> Bool {
+        #if CADENCE_DELTA
+        return true
+        #else
+        // Not `CommunityBackendProvider.current`: with "Sync community data with iCloud" off that is the
+        // no-op backend, and anything uploaded earlier would stay.
+        let result = await CloudKitCommunityBackend.shared.deleteUserCommunityData()
+        if !result.succeeded {
             Self.log.error("deleteAccount CloudKit: \(result.errors.joined(separator: "; "), privacy: .public)")
         }
+        return result.succeeded
+        #endif
+    }
+
+    /// Signs out if the user removed Cadence from their Apple Account. Runs stay on this iPhone.
+    /// Only `.revoked` counts: `.notFound` and errors also happen offline or without an Apple ID.
+    func signOutIfAppleAccessRevoked() async {
+        guard let user = session?.userIdentifier else { return }
+        let state = try? await ASAuthorizationAppleIDProvider().credentialState(forUserID: user)
+        guard state == .revoked, session?.userIdentifier == user else { return }
         signOut()
     }
 

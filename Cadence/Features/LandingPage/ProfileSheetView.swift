@@ -27,7 +27,6 @@ struct ProfileSheetView: View {
     @State private var orgStatusMessage: String?
     @ObservedObject private var backup = CadenceBackupService.shared
     @State private var backupMessage: String?
-    @State private var showDeleteBackupQuestion = false
     @AppStorage(CommunityPreferences.shareRunsWithOrganizationsKey) private var shareRunsWithOrganizations = true
     @AppStorage(CommunityPreferences.shareHeatAlertsWithOrganizersKey) private var shareHeatAlerts = false
 
@@ -130,25 +129,8 @@ struct ProfileSheetView: View {
                 }
                 Button("Cancel", role: .cancel) {}
             }
-            .confirmationDialog("Delete Account Forever?", isPresented: $showDeleteConfirm, titleVisibility: .visible) {
-                Button("Delete Account", role: .destructive) {
-                    showDeleteBackupQuestion = true
-                }
-                Button("Cancel", role: .cancel) {}
-            } message: {
-                Text("Removes your Cadence profile, workout maps, and local org shells on this device, and deletes community data Cadence stored in your iCloud (profile card and run summaries — never GPS maps). The app returns to Sign In.")
-            }
-            .alert("Also delete your backup?", isPresented: $showDeleteBackupQuestion) {
-                Button("Keep Backup", role: .cancel) {
-                    deleteAccount(alsoDeleteBackup: false)
-                }
-                Button("Delete Backup", role: .destructive) {
-                    deleteAccount(alsoDeleteBackup: true)
-                }
-            } message: {
-                Text("All run and exertion data will be deleted and can never be restored.")
-            }
         }
+        .accountDeletionFlow(isPresented: $showDeleteConfirm) { dismiss() }
     }
 
     @ViewBuilder
@@ -345,27 +327,6 @@ struct ProfileSheetView: View {
         .disabled(backup.isWorking)
     }
 
-    private func deleteAccount(alsoDeleteBackup: Bool) {
-        CadenceHaptics.delete()
-        Task {
-            // Org activity first: it sits in organizers' zones, which deleteAccount leaves,
-            // and the org list is read from SwiftData before the local wipe.
-            await deleteOrgActivityBeforeAccountWipe()
-            if alsoDeleteBackup {
-                await CadenceBackupService.shared.deleteBackup()
-            } else {
-                // The backup stays in iCloud and restores on the next sign-in.
-                await CadenceBackupService.shared.writeBackup(context: modelContext)
-                CadenceBackupService.shared.forgetThisDevice()
-            }
-            // Cloud first while the Apple session is still live; failures must not brick local wipe.
-            try? await auth.deleteAccount()
-            LocalAccountWipe.wipeLocalCadenceData(modelContext: modelContext)
-            await NotificationService.shared.clearAllForAccountWipe()
-            dismiss()
-        }
-    }
-
     static func restoreMessage(_ summary: CadenceBackupService.RestoreSummary) -> String {
         if summary.isEmpty { return "Everything in the backup is already on this iPhone." }
         var parts: [String] = []
@@ -404,26 +365,6 @@ struct ProfileSheetView: View {
             get: { CommunityPreferences.shareAllSummariesWithFriends },
             set: { CommunityPreferences.shareAllSummariesWithFriends = $0 }
         )
-    }
-
-    /// Delete Account: remove the runs this account posted to its organizations, and members'
-    /// runs from orgs it organizes (best-effort).
-    private func deleteOrgActivityBeforeAccountWipe() async {
-        #if !CADENCE_DELTA
-        // First, so a sync already running can't re-post runs after they're deleted.
-        CloudKitShareService.shared.suspendOrgActivityPublishing()
-        let orgIDs = OrganizationRepository.shared.myOrganizationIDs(in: modelContext)
-        await OrgHeatAlertService.shared.deleteForAccountWipe(orgIds: orgIDs)
-        // Not gated on "Sync community data with iCloud": turning that off doesn't withdraw posts.
-        // With no iCloud account or no network these calls skip each org they can't reach.
-        // What this device posted (orgs since left too; failures are queued for
-        // `retryOrgActivityWithdrawals`), then anything else of ours in current orgs, by creator.
-        await CloudKitShareService.shared.withdrawPublishedOrgActivity()
-        guard !orgIDs.isEmpty else { return }
-        await CloudKitShareService.shared.deleteMyOrgActivity(orgIds: orgIDs, purgeOwnedOrgs: true)
-        // Workouts sent to units come down too; a unit this account owns loses its board.
-        await OrgWorkoutBoardService.shared.removeMyPosts(orgIds: orgIDs)
-        #endif
     }
 
     private var inboxSection: some View {
@@ -490,7 +431,7 @@ struct ProfileSheetView: View {
             }
             .listRowBackground(CadenceTheme.danger)
         } footer: {
-            Text("Permanently removes your Cadence profile and community data. This cannot be undone.")
+            Text("Permanently removes your Cadence profile, runs, community data and backup. This cannot be undone.")
         }
     }
 

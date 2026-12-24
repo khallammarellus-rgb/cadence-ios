@@ -158,7 +158,7 @@ final class CloudKitCommunityBackend: CommunityBackend {
 
     // MARK: - Delete (safe)
 
-    /// Deletes this user’s private community records. Failures are collected — caller still wipes local state.
+    /// Deletes this user’s private community records. Failures are collected; the caller offers a retry.
     /// Org activity posted into organizers' zones must be deleted before this runs
     /// (`CloudKitShareService.deleteMyOrgActivity(orgIds:purgeOwnedOrgs: true)`, from Profile's
     /// Delete Account, which also clears members' runs from orgs we organize): `stopAllShares`
@@ -167,10 +167,9 @@ final class CloudKitCommunityBackend: CommunityBackend {
         var deleted = 0
         var errors: [String] = []
 
-        await refreshAvailability()
-        guard isAvailable else {
-            // Nothing in cloud, or iCloud off — treat as success for app flow.
-            return CommunityDeleteResult(deletedPrivateRecords: 0, errors: [])
+        // The account itself, not `isAvailable`, which is also false when the user turned sync off.
+        guard (try? await container.accountStatus()) == .available else {
+            return CommunityDeleteResult(deletedPrivateRecords: 0, errors: ["iCloud account unavailable"])
         }
 
         for type in [RecordType.profile, RecordType.runSummary] {

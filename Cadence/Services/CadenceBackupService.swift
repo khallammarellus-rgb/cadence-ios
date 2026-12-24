@@ -39,6 +39,8 @@ final class CadenceBackupService: ObservableObject {
     @Published private(set) var isWorking = false
 
     private let store = BackupStore()
+    /// On during Delete Account, so a background save can't put the backup back.
+    private var writesPaused = false
 
     struct RestoreSummary: Equatable {
         var runs = 0
@@ -94,7 +96,7 @@ final class CadenceBackupService: ObservableObject {
     /// since its last save; otherwise merges with the stored archive and saves.
     @discardableResult
     func writeBackup(context: ModelContext, force: Bool = false) async -> Bool {
-        guard let me = owner(in: context) else { return false }
+        guard !writesPaused, let me = owner(in: context) else { return false }
         let defaults = UserDefaults.standard
         let written = Self.writtenIDs(defaults)
         let local = BackupArchive(
@@ -133,6 +135,8 @@ final class CadenceBackupService: ObservableObject {
         do {
             let binding = try await store.accountBinding()
             let sealed = try BackupSeal.seal(merged, binding: binding)
+            // Delete Account may have started during the awaits above.
+            guard !writesPaused else { return false }
             let tag = try await store.save(sealed)
             Self.saveWrittenIDs(written.adding(local), defaults)
             defaults.set(localDigest, forKey: Self.localDigestKey)
@@ -147,18 +151,23 @@ final class CadenceBackupService: ObservableObject {
         }
     }
 
-    /// Delete Account › "Delete Backup". Permanent.
-    func deleteBackup() async {
+    /// Delete Account. Permanent. False when iCloud couldn't confirm it.
+    func deleteBackup() async -> Bool {
         do {
             try await store.delete()
         } catch {
             Self.log.error("backup delete failed: \(String(describing: error), privacy: .public)")
+            return false
         }
         forgetThisDevice()
+        return true
     }
 
-    /// After a local wipe that keeps the backup: this iPhone no longer "had" those runs, so the next
-    /// write must not treat them as deleted here, and the next launch must restore them.
+    func pauseWrites() { writesPaused = true }
+    func resumeWrites() { writesPaused = false }
+
+    /// After the backup is deleted or this iPhone is wiped: it no longer "had" those runs, so the next
+    /// write must not treat them as deleted here, nor skip because nothing changed.
     func forgetThisDevice() {
         let defaults = UserDefaults.standard
         for key in [

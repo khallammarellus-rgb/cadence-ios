@@ -6,6 +6,7 @@ import UIKit
 struct SignInGateView: View {
     @ObservedObject private var auth = AuthSessionManager.shared
 
+    @AppStorage(AuthSessionManager.accountDeletedNoticeKey) private var showAccountDeleted = false
     @State private var errorMessage: String?
     @State private var isBusy = false
 
@@ -44,6 +45,8 @@ struct SignInGateView: View {
                     Spacer(minLength: 32)
 
                     VStack(spacing: 14) {
+                        if showAccountDeleted { AccountDeletedNotice() }
+
                         if let errorMessage {
                             Text(errorMessage)
                                 .font(.caption)

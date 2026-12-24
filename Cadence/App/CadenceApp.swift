@@ -1,3 +1,4 @@
+import AuthenticationServices
 import SwiftUI
 import SwiftData
 import OSLog
@@ -209,6 +210,10 @@ struct RootView: View {
             }
         }
         .onChange(of: scenePhase) { _, phase in handleScenePhase(phase) }
+        .onReceive(
+            NotificationCenter.default.publisher(for: ASAuthorizationAppleIDProvider.credentialRevokedNotification)
+                .receive(on: DispatchQueue.main)
+        ) { _ in checkAppleAccess() }
         .onReceive(NotificationCenter.default.publisher(for: WidgetSnapshotPublisher.skinDidChange)) { _ in
             // Home Screen widget wears the CADENCE skin or the service's colors, like the app.
             WidgetSnapshotPublisher.publishAppearance()
@@ -276,6 +281,13 @@ struct RootView: View {
         runSettings.appAppearance == .dark ? .dark : .light
     }
 
+    /// Signs out when the user has removed Cadence from their Apple Account. Never during a run, which
+    /// signing out would take off screen; the next return to the app checks again.
+    private func checkAppleAccess() {
+        guard !runTracker.isActive else { return }
+        Task { await authManager.signOutIfAppleAccessRevoked() }
+    }
+
     /// Backgrounding publishes the widget and writes the backup; coming back re-syncs what may have
     /// changed while away.
     private func handleScenePhase(_ phase: ScenePhase) {
@@ -297,6 +309,7 @@ struct RootView: View {
         }
         if phase == .active {
             workoutStartCoordinator.reconcileCountdown()
+            checkAppleAccess()
             // Warm resume never re-runs onAppear/.task — pick up news posted while away
             // (throttled; the ledger makes this safe to race the launch refresh).
             if !profiles.isEmpty {

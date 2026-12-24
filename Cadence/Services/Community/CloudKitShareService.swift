@@ -1309,7 +1309,7 @@ final class CloudKitShareService {
     // MARK: - Delete
 
     /// Delete Account: remove everything this user has in the community databases. The history backup is
-    /// not here; it sits in the default zone and Profile asks about it separately.
+    /// not here; it sits in the default zone and `CadenceBackupService.deleteBackup` removes it.
     func stopAllShares() async -> [String] {
         // First, because it reads our own code and friends' codes from the zones deleted below.
         var errors = await deleteMyPublicRecords()
@@ -1322,15 +1322,33 @@ final class CloudKitShareService {
         } catch {
             errors.append("community zone: \(error.localizedDescription)")
         }
-        do {
-            let zones = try await sharedDB.allRecordZones()
-            for zone in zones {
-                try await sharedDB.deleteRecordZone(withID: zone.zoneID)
-            }
-        } catch {
-            errors.append("leave shares: \(error.localizedDescription)")
+        errors.append(contentsOf: await leaveSharedZones())
+        // Kept after a failure: the user can still cancel, and nothing on this iPhone may be wiped before then.
+        if errors.isEmpty {
+            UserDefaults.standard.removeObject(forKey: acceptedFriendsKey)
         }
-        UserDefaults.standard.removeObject(forKey: acceptedFriendsKey)
+        return errors
+    }
+
+    /// Leave every share we joined. Each is tried on its own, so one failure doesn't keep the rest,
+    /// and a share its owner already ended counts as left.
+    private func leaveSharedZones() async -> [String] {
+        let zones: [CKRecordZone]
+        do {
+            zones = try await sharedDB.allRecordZones()
+        } catch {
+            return ["leave shares: \(error.localizedDescription)"]
+        }
+        var errors: [String] = []
+        for zone in zones {
+            do {
+                try await sharedDB.deleteRecordZone(withID: zone.zoneID)
+            } catch let error as CKError where Self.isGoneCode(error.code) {
+                continue
+            } catch {
+                errors.append("leave share: \(error.localizedDescription)")
+            }
+        }
         return errors
     }
 

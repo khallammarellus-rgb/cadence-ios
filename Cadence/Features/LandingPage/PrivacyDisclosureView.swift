@@ -34,7 +34,7 @@ enum CadencePrivacyDisclosure {
     Location, Health, Motion, Music, Calendar, and notifications are optional. Revoke in iOS Settings.
 
     DELETE VS SIGN OUT
-    Sign Out ends the Apple session. Local workouts remain. Delete Account Forever wipes local Cadence data, CloudKit profile/summaries, friend and invite records, organizations the user owns (for every member) and the Strava sign-in, then asks whether to delete the history backup too: Keep Backup restores the history at the next sign-in; Delete Backup removes it for good. Workouts already written to Apple Health remain until the user deletes them there.
+    Sign Out ends the Apple session. Local workouts remain. Delete Account Forever wipes local Cadence data, CloudKit profile/summaries, friend and invite records, organizations the user owns (for every member), the Strava sign-in and the history backup. Sign Out keeps both the runs and the backup. If iCloud can’t be reached, Cadence says so and offers a retry. Removing Cadence from the Apple Account is a separate step in Apple’s settings; Cadence links to it after deletion. Workouts already written to Apple Health remain until the user deletes them there.
 
     HEALTH
     The Exertion model is an educational heuristic. Share heat alerts with my organizers is off by default. When on, each logged run's heat level goes to the user's organizers, encrypted so only they can read it; never what went into it (factors, check-in answers, ratings, heart rate or other Health data). Turning it off deletes what was shared.

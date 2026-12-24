@@ -6,8 +6,8 @@ import SwiftData
 ///
 /// Sign Out keeps SwiftData so a returning Apple ID can restore.
 /// Delete Account must match product copy: profile, run maps, goals, workouts,
-/// and local org shells leave this device; CloudKit community records are
-/// best-effort via `AuthSessionManager.deleteAccount()`.
+/// and local org shells leave this device. `AccountDeletionFlow` deletes the
+/// iCloud side first.
 enum LocalAccountWipe {
     private static let log = Logger(subsystem: "com.cadence.app", category: "Account")
 

@@ -113,6 +113,7 @@
 		ED0B96BEFBBAFA473731293B /* UnitWorkoutViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 988ED58C9A8B1FAD8CC73428 /* UnitWorkoutViews.swift */; };
 		B884FA90ECC7D33BA4E04A5D /* HIITFormatSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 173A4B190F992267FBE50A98 /* HIITFormatSection.swift */; };
 		BE64288774E754E39AA50 /* ServiceBranchPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F519C8046F8864929B9C8 /* ServiceBranchPickerView.swift */; };
+		4482C9FB9A626ED47CD43 /* AccountDeletionFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD1515085ABE1B23CF5A2 /* AccountDeletionFlow.swift */; };
 		4482C9FB9A626ED47CD42 /* DefaultSkinServiceSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD1515085ABE1B23CF5A1 /* DefaultSkinServiceSheet.swift */; };
 		BFFFE1B897C84E04B3371D5D /* LiveActivityIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B0120D065C54B14B3A76620 /* LiveActivityIntents.swift */; };
 		C0ACHSPK02E6F4789A12345F0 /* CoachSpeechEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0ACHSPK01E6F4789A12345F0 /* CoachSpeechEngine.swift */; };
@@ -432,6 +433,7 @@
 		F3AED86720004B6796332D13 /* LocalProfileRestorer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LocalProfileRestorer.swift; path = Cadence/Services/LocalProfileRestorer.swift; sourceTree = SOURCE_ROOT; };
 		F444E5A8FC8C7445BAF53 /* StrainFlameBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StrainFlameBadge.swift; path = Cadence/Components/StrainFlameBadge.swift; sourceTree = SOURCE_ROOT; };
 		F519C8046F8864929B9C8 /* ServiceBranchPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ServiceBranchPickerView.swift; path = Cadence/Features/LandingPage/ServiceBranchPickerView.swift; sourceTree = SOURCE_ROOT; };
+		AD1515085ABE1B23CF5A2 /* AccountDeletionFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AccountDeletionFlow.swift; path = Cadence/Features/LandingPage/AccountDeletionFlow.swift; sourceTree = SOURCE_ROOT; };
 		AD1515085ABE1B23CF5A1 /* DefaultSkinServiceSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DefaultSkinServiceSheet.swift; path = Cadence/Features/LandingPage/DefaultSkinServiceSheet.swift; sourceTree = SOURCE_ROOT; };
 		F70819291E6F4789A123457A /* RunAnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunAnalysisView.swift; sourceTree = "<group>"; };
 		C4D3A0031E6F4789A12345A1 /* RunPaceCharts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunPaceCharts.swift; sourceTree = "<group>"; };
@@ -769,6 +771,7 @@
 				PRIVDIS02E6F4789A1234502 /* PrivacyDisclosureView.swift */,
 				FRNDSHEET02E6F4789A123402 /* FriendsSheetView.swift */,
 				F519C8046F8864929B9C8 /* ServiceBranchPickerView.swift */,
+				AD1515085ABE1B23CF5A2 /* AccountDeletionFlow.swift */,
 				AD1515085ABE1B23CF5A1 /* DefaultSkinServiceSheet.swift */,
 				A1B2C3DD1E6F4789A1234594 /* NotificationPreferencesSection.swift */,
 				N0T1NBX03E6F4789A12345F2 /* NotificationInboxView.swift */,
@@ -1233,6 +1236,7 @@
 				O1N2O3B402E6F4789A12345A4 /* OnboardingAccountStep.swift in Sources */,
 				O1N2O3B403E6F4789A12345A5 /* ProfileAvatarView.swift in Sources */,
 				BE64288774E754E39AA50 /* ServiceBranchPickerView.swift in Sources */,
+				4482C9FB9A626ED47CD43 /* AccountDeletionFlow.swift in Sources */,
 				4482C9FB9A626ED47CD42 /* DefaultSkinServiceSheet.swift in Sources */,
 				BA52F76782D0440F2BD44 /* OrganizationRosterSheet.swift in Sources */,
 				B7AC83947B6CA431D94F0 /* StrainFlameBadge.swift in Sources */,
