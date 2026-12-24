@@ -1,0 +1,6 @@
+// Shared build settings for the Cadence app target.
+// Real Strava credentials live in the git-ignored Secrets.xcconfig (see Secrets.example.xcconfig).
+STRAVA_CLIENT_ID =
+STRAVA_CLIENT_SECRET =
+
+#include? "Secrets.xcconfig"

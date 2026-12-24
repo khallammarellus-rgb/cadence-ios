@@ -1,0 +1,1669 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		W1DG3FET02E6F4789A12345A9 /* WidgetNewsFetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = W1DG3FET01E6F4789A12345A9 /* WidgetNewsFetcher.swift */; };
+		W1DG3VEW02E6F4789A12345A8 /* CadenceHomeWidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = W1DG3VEW01E6F4789A12345A8 /* CadenceHomeWidgetViews.swift */; };
+		W1DG3NWS02E6F4789A12345B1 /* CadenceHomeWidgetNewsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = W1DG3NWS01E6F4789A12345B1 /* CadenceHomeWidgetNewsViews.swift */; };
+		W1DG3RUN02E6F4789A12345B2 /* CadenceHomeWidgetRunViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = W1DG3RUN01E6F4789A12345B2 /* CadenceHomeWidgetRunViews.swift */; };
+		W1DG3UNT02E6F4789A12345B3 /* CadenceHomeWidgetUnitViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = W1DG3UNT01E6F4789A12345B3 /* CadenceHomeWidgetUnitViews.swift */; };
+		W1DG3HOM02E6F4789A12345A7 /* CadenceHomeWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = W1DG3HOM01E6F4789A12345A7 /* CadenceHomeWidget.swift */; };
+		W1DG3MAR03E6F4789A12345A6 /* MARADMINFeedClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E1F2021E6F4789A1234570 /* MARADMINFeedClient.swift */; };
+		W1DG3RSS03E6F4789A12345A5 /* RSSFeedParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C9D0E01E6F4789A123456E /* RSSFeedParser.swift */; };
+		W1DG3CAT03E6F4789A12345A4 /* WidgetNewsCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = W1DG3CAT01E6F4789A12345A4 /* WidgetNewsCatalog.swift */; };
+		W1DG3CAT02E6F4789A12345A4 /* WidgetNewsCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = W1DG3CAT01E6F4789A12345A4 /* WidgetNewsCatalog.swift */; };
+		002A924E0BCC40D0BA102945 /* UserTypeStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75B708AE6B8A4EF8BE7A693B /* UserTypeStep.swift */; };
+		059BC09F3CB14F539AA5CDAD /* CadenceLiveActivityExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9A84B0E331F84B30AC453D9C /* CadenceLiveActivityExtension.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		066818ACB299442185C16216 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 227071E6716A4249AF5E688E /* Preview Assets.xcassets */; };
+		0677A5C25C804C73AD77268F /* PushRegistration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AA73EBD6FD942F8BF5A85DB /* PushRegistration.swift */; };
+		11F17729DA304999AF9AFE2F /* RunSummaryUploader.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC084A836B1D4870ADDD6926 /* RunSummaryUploader.swift */; };
+		18A67168CDFB4454A6BC90D3 /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6B16F4EDCC3439E8E1D34E0 /* Enums.swift */; };
+		194CB2F728C346FFA8BF06E2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6E7EF6C15BFE4094B9194899 /* Assets.xcassets */; };
+		1EAB69EBA4C14D6AB200A889 /* RunConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD8AFEDB6DA441A5A97DF0A3 /* RunConfiguration.swift */; };
+		0B243D7D15135F8A5D260AF5 /* WorkoutShare.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B1140B86A77B4B6E31EAF84 /* WorkoutShare.swift */; };
+		2D43F43F4793AAD21DD5540F /* WorkoutBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E70873AB680AF23EA5DCB2 /* WorkoutBoard.swift */; };
+		55E8D43B909515847E5547E4 /* Base64URL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B5B1F085504B5406E03240 /* Base64URL.swift */; };
+		60CB161E99A204E55C563A08 /* WorkoutResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4B7E394AFEE22B20607FCFE /* WorkoutResult.swift */; };
+		B9ECA92990DDAA6F1864C9E4 /* WorkoutSpec+Legacy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26B73208581932B4E00B20E9 /* WorkoutSpec+Legacy.swift */; };
+		068C3FF0011B38CEDDE1ED68 /* RunConfiguration+Health.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F8183FD945A36C3751BF4FF /* RunConfiguration+Health.swift */; };
+		5E0C0C3F54F0492E45D813CF /* WorkoutSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0933369D924D68BAA745A0 /* WorkoutSpec.swift */; };
+		2265B9486DFF4A12A0C84CC9 /* ProfileSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 955C730624764DB4AFA0D46D /* ProfileSheetView.swift */; };
+		22F6D3BA67694B55BAC0044F /* DeepLinkRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C166DA381987483A8721E44F /* DeepLinkRouter.swift */; };
+		27971CFC856B42308CF5E9E9 /* OrganizationRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = D53EE73708DB4F90AC66D20E /* OrganizationRepository.swift */; };
+		C304121D249C44BE21D5E34B /* OrgWorkoutBoardService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB727E4E645413E8D4EC2241 /* OrgWorkoutBoardService.swift */; };
+		2AF68DD1DCCD44FA989C3E17 /* RootPagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81B50515FC9A4FCA933D6836 /* RootPagerView.swift */; };
+		2C87D6A2BBA3460DB38593E3 /* AppleMusicWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12EA311D11F3476386EEC246 /* AppleMusicWidget.swift */; };
+		3184EC11765C4F69A649F490 /* CadenceTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3180601E7D24BCFB941CBD8 /* CadenceTheme.swift */; };
+		49D88C4DAD0741388A882C31 /* FriendsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2B6B1C87FF7428EABF6105D /* FriendsRepository.swift */; };
+		4A089E5873964424BE57E58E /* EffortRatingSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7312CD9722E74EE597002C0F /* EffortRatingSheet.swift */; };
+		4D482223CBF74DA59A2B1DF1 /* RunLiveActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6BD9D1CF72347D2A0BD5E41 /* RunLiveActivityAttributes.swift */; };
+		4E37578CFC0C4C1486E82E21 /* PersonalRecordsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54318CE218074874B9E32EE2 /* PersonalRecordsView.swift */; };
+		5B8E7EAF2C7E42C485D56F1C /* RunSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF88AA7F5CBB4DEEA913E62E /* RunSummaryView.swift */; };
+		635BBAF0D85D4A768A69A57A /* RunModePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78E6B8F381D84844BDD89838 /* RunModePicker.swift */; };
+		63FF5762A82D4676A9A74E73 /* RunSettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 270DAE244EAC43BEA797FC71 /* RunSettingsSheet.swift */; };
+		682C2CE47F7343A1BF4A6D38 /* AnnouncementBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E62A8321DDBB4CB1966BEF62 /* AnnouncementBuilder.swift */; };
+		69C9B4C64770414CB835FDA1 /* OnboardingFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67240836B26D4587A7957DE9 /* OnboardingFlowView.swift */; };
+		6E5087DF056549588B2773B2 /* PaceCoach.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE57918125434B6FAC61A54C /* PaceCoach.swift */; };
+		6ED7605DD07049599FB2968D /* RunTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A19C458061E948B38732F239 /* RunTracker.swift */; };
+		5326439D49E518557CD5A497 /* WorkoutExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = E89F049B1E561331B16AC4C2 /* WorkoutExecutor.swift */; };
+		DB6732FA64D3CBA39F134F6B /* WorkoutSetRunners.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00CA836C3AB66D6B6B7CFB9A /* WorkoutSetRunners.swift */; };
+		2338541BA1843430AA3E1298 /* WorkoutVoiceCues.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C01EE9AD6FBF6D1FAAC66C3 /* WorkoutVoiceCues.swift */; };
+		20B3D418E527A5FA0C3D21C1 /* ExerciseCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2322458EBE206A23B71FE96 /* ExerciseCatalog.swift */; };
+		FC614CFFC9754A00A6C5FDB4 /* WorkoutRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E00A1706EECE6C39AA8DD2D /* WorkoutRequest.swift */; };
+		B694EBF283E22D0502909832 /* WorkoutGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 889BABC270D3D602460D114F /* WorkoutGenerator.swift */; };
+		09305D7AE2BD75C360E21B4C /* CalisthenicsWorkoutBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED680330B6AB5086725C3147 /* CalisthenicsWorkoutBuilder.swift */; };
+		97DC3CB69C0E20D9B47B2450 /* RunWorkoutBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE2D16CAECCC87A40D0E9990 /* RunWorkoutBuilder.swift */; };
+		E2F3F52FC4056CD0DFE39521 /* WorkoutTimeEstimate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC23C8C120123889E88F23DB /* WorkoutTimeEstimate.swift */; };
+		2EC9388E2EC30889738345A0 /* WorkoutTweaks.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2C1533C84459967CABE28D7 /* WorkoutTweaks.swift */; };
+		A794014AB02265D68A798708 /* WorkoutBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC43520ED5AFBCA80B9C7F46 /* WorkoutBuilderView.swift */; };
+		EB2D8B10B3618DFFFA710601 /* WorkoutBuilderInputs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4713E8FB87D1494B65E6FBE3 /* WorkoutBuilderInputs.swift */; };
+		74EF33F691944E409231BE60 /* SignInGateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 917C7ED155C045BD86968064 /* SignInGateView.swift */; };
+		7BF2282389D942B498F71D16 /* FragmentAnnouncer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F4662EB708E4F03BB9939F3 /* FragmentAnnouncer.swift */; };
+		808BF6BBDE1244D2AE9FB60B /* ProfileIconButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EC8AB1CE87B4DB5885FE688 /* ProfileIconButton.swift */; };
+		8C0E546354A7497BBB1E10AC /* CadenceLiveActivityBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5A3BCCD24474F7FB4942301 /* CadenceLiveActivityBundle.swift */; };
+		92A9D516F4DF47518AF77ADD /* BeginButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B09E1AD817574EBB8722DAF0 /* BeginButtonView.swift */; };
+		942607ACD1C048FDAAAE3D8D /* RunPlannerSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4A645FD4084072872D0FB9 /* RunPlannerSection.swift */; };
+		9B458755A9024210BA17D642 /* SavedWorkout.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1A20BCE8B484DD98A8A83B6 /* SavedWorkout.swift */; };
+		9D64DE4BE5A24479AA71B3FE /* NewsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDC96F39130D491E9BC96357 /* NewsView.swift */; };
+		A1B2C3D401BRANCHTHM01 /* BranchTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D401BRANCHTHM00 /* BranchTheme.swift */; };
+		4AC6BCEEED9CE8F8F5CF7 /* CadenceLightSkin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CCE89DFE4448A086A6E6 /* CadenceLightSkin.swift */; };
+		A1B2C3D401SERVICEBR01 /* ServiceBranch.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D401SERVICEBR00 /* ServiceBranch.swift */; };
+		A1B2C3D401SVCBRSTP01 /* ServiceBranchStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D401SVCBRSTP00 /* ServiceBranchStep.swift */; };
+		A1B2C3D51E6F4789A1234567 /* RunAppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D41E6F4789A1234567 /* RunAppIntents.swift */; };
+		A1B2C3D81E6F4789A1234591 /* NotificationPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D71E6F4789A1234591 /* NotificationPreferences.swift */; };
+		A1B2C3DA1E6F4789A1234592 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D91E6F4789A1234592 /* NotificationService.swift */; };
+		A1B2C3DC1E6F4789A1234593 /* CheckInEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3DB1E6F4789A1234593 /* CheckInEvaluator.swift */; };
+		A1B2C3DE1E6F4789A1234594 /* NotificationPreferencesSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3DD1E6F4789A1234594 /* NotificationPreferencesSection.swift */; };
+		A2B3C4D51E6F4789A1234575 /* RunRouteAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2B3C4D41E6F4789A1234575 /* RunRouteAnalyzer.swift */; };
+		A2B3C4D51E6F4789A1234590 /* AutoPauseGuard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2B3C4D41E6F4789A1234590 /* AutoPauseGuard.swift */; };
+		A6736D6409392FEC86E1AB30 /* BranchFitnessScoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4271827A5F5EE764CFFC117F /* BranchFitnessScoring.swift */; };
+		C107D3F3E6DCB3A63BE11032 /* SpecialtyFitnessTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F7BBA4468B25887F9F65FDB /* SpecialtyFitnessTests.swift */; };
+		C4D3A0021E6F4789A12345A1 /* RunAnalysisModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D3A0011E6F4789A12345A1 /* RunAnalysisModel.swift */; };
+		A5996483FE194D78B108B235 /* CommunitySyncCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7707FE73B4FD49039483D046 /* CommunitySyncCoordinator.swift */; };
+		A7B8C9D01E6F4789A123456D /* NewsFeedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7B8C9CF1E6F4789A123456D /* NewsFeedStore.swift */; };
+		A8192A3B1E6F4789A123457B /* FitnessCalculatorPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8192A3A1E6F4789A123457B /* FitnessCalculatorPanel.swift */; };
+		A89499568B6545F5B4A8A2F7 /* RunSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 515C354B894E4B18A7735E7F /* RunSession.swift */; };
+		AMUSIC01E6F4789A12345FB /* AppleMusicPlayerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AMUSIC00E6F4789A12345FB /* AppleMusicPlayerService.swift */; };
+		AMUSIC03E6F4789A12345FB /* AppleMusicBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AMUSIC02E6F4789A12345FB /* AppleMusicBrowserView.swift */; };
+		B09AA4E9375D426EAB09EB10 /* ProfileStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03E1B74A0EC94890B5A6BF1A /* ProfileStep.swift */; };
+		B1C2D3E411E6F4789A12345B4 /* APIConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C2D3E401E6F4789A12345B0 /* APIConfiguration.swift */; };
+		B1C2D3E412E6F4789A12345B5 /* CadenceAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C2D3E402E6F4789A12345B1 /* CadenceAPIClient.swift */; };
+		B1C2D3E413E6F4789A12345B6 /* AuthSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C2D3E403E6F4789A12345B2 /* AuthSessionManager.swift */; };
+		B1C2D3E414E6F4789A12345B7 /* CommunityConfig.plist in Resources */ = {isa = PBXBuildFile; fileRef = B1C2D3E404E6F4789A12345B3 /* CommunityConfig.plist */; };
+		B2C3D4DF1E6F4789A1234595 /* WorkoutStartCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2C3D4DE1E6F4789A1234595 /* WorkoutStartCoordinator.swift */; };
+		B2C3D4E11E6F4789A1234596 /* WorkoutMediaWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2C3D4E01E6F4789A1234596 /* WorkoutMediaWidget.swift */; };
+		B2C3D4E61E6F4789A1234568 /* RunActionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2C3D4E51E6F4789A1234568 /* RunActionCoordinator.swift */; };
+		B3C4D5E61E6F4789A1234576 /* SlideUpPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3C4D5E51E6F4789A1234576 /* SlideUpPanel.swift */; };
+		B60A488F08134ED19DDAC236 /* RecruiterStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DB277BC31E1401985A5E012 /* RecruiterStep.swift */; };
+		B67ABC1FCEBE4F3D9C0517AC /* LandingPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D45D27C7D01345CB860B8449 /* LandingPageView.swift */; };
+		B7AC83947B6CA431D94F0 /* StrainFlameBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = F444E5A8FC8C7445BAF53 /* StrainFlameBadge.swift */; };
+		B8C9D0E11E6F4789A123456E /* RSSFeedParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C9D0E01E6F4789A123456E /* RSSFeedParser.swift */; };
+		B8E3A2B62B2F49ABA428F186 /* PasswordRequirementsChecklist.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB9377802EDC4417A45794AD /* PasswordRequirementsChecklist.swift */; };
+		B92A3B4C1E6F4789A123457C /* FitnessLogPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B92A3B4B1E6F4789A123457C /* FitnessLogPanel.swift */; };
+		B9CE97C04882473BBFB2C595 /* MusicFadeController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24F6703C0AC64302BFD9C080 /* MusicFadeController.swift */; };
+		BA52F76782D0440F2BD44 /* OrganizationRosterSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7B96E6E07DA74929A3B6 /* OrganizationRosterSheet.swift */; };
+		BDF663644EDA4AC5A4E4C7DC /* OCONUSRouteObfuscator.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCCB41DB13384CA1B75D6596 /* OCONUSRouteObfuscator.swift */; };
+		BE4E4CEC57624FB99BB0344C /* ConfigureRunMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53ACA0CDC3E8494CAD997870 /* ConfigureRunMenuView.swift */; };
+		6D9DE917BBDE453ED480D746 /* SharedWorkoutImportSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A78BB114DC5B9AD15BA754AC /* SharedWorkoutImportSheet.swift */; };
+		ED0B96BEFBBAFA473731293B /* UnitWorkoutViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 988ED58C9A8B1FAD8CC73428 /* UnitWorkoutViews.swift */; };
+		B884FA90ECC7D33BA4E04A5D /* HIITFormatSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 173A4B190F992267FBE50A98 /* HIITFormatSection.swift */; };
+		BE64288774E754E39AA50 /* ServiceBranchPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F519C8046F8864929B9C8 /* ServiceBranchPickerView.swift */; };
+		4482C9FB9A626ED47CD42 /* DefaultSkinServiceSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD1515085ABE1B23CF5A1 /* DefaultSkinServiceSheet.swift */; };
+		BFFFE1B897C84E04B3371D5D /* LiveActivityIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B0120D065C54B14B3A76620 /* LiveActivityIntents.swift */; };
+		C0ACHSPK02E6F4789A12345F0 /* CoachSpeechEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0ACHSPK01E6F4789A12345F0 /* CoachSpeechEngine.swift */; };
+		C3D4E5F71E6F4789A1234569 /* MediaItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3D4E5F61E6F4789A1234569 /* MediaItem.swift */; };
+		C47195B927AD4845A6F68D2F /* SettingsIconButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5761E672FEBC453FA2FFBAF7 /* SettingsIconButton.swift */; };
+		C4D3HAPT02E6F4789A12345H1 /* CadenceHaptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D3HAPT01E6F4789A12345H1 /* CadenceHaptics.swift */; };
+		C4D3NCE01CADENCEBRND01 /* CadenceBrand.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D3NCE00CADENCEBRND00 /* CadenceBrand.swift */; };
+		C4D3NCE01CREATEORG001 /* CreateOrganizationSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D3NCE00CREATEORG000 /* CreateOrganizationSheet.swift */; };
+		C4D5E6141E6F4789A1234598 /* WorkoutMediaPickerMenus.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D5E6131E6F4789A1234598 /* WorkoutMediaPickerMenus.swift */; };
+		C4D5E6161E6F4789A1234599 /* LandingPageLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D5E6151E6F4789A1234599 /* LandingPageLayout.swift */; };
+		C4D5E6F71E6F4789A1234577 /* RunFormatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D5E6F61E6F4789A1234577 /* RunFormatters.swift */; };
+		C7507A0F4E15450E89216851 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C5393158CB24F1E956DDDB7 /* UserProfile.swift */; };
+		C8B2D3E4F5061728394A5B6C /* RunTracker+LiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A1C2D3E4F5061728394A5B /* RunTracker+LiveActivity.swift */; };
+		C9D0E1F21E6F4789A123456F /* ArticleContentFetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9D0E1F11E6F4789A123456F /* ArticleContentFetcher.swift */; };
+		CA3B4C5D1E6F4789A123457D /* RecentRunsPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA3B4C5C1E6F4789A123457D /* RecentRunsPanel.swift */; };
+		CA978B556B1B4C43A3B5FFBB /* CadenceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 410113E42BB844E8B5A2F84C /* CadenceApp.swift */; };
+		CFFD8136DB494CB7BF739D76 /* RunLiveActivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDE41616800749C997248C75 /* RunLiveActivityManager.swift */; };
+		CKBE01A01E6F4789A1234501 /* CommunityBackend.swift in Sources */ = {isa = PBXBuildFile; fileRef = CKBE01B01E6F4789A1234501 /* CommunityBackend.swift */; };
+		CKBE01A02E6F4789A1234502 /* CloudKitCommunityBackend.swift in Sources */ = {isa = PBXBuildFile; fileRef = CKBE01B02E6F4789A1234502 /* CloudKitCommunityBackend.swift */; };
+		CKBE01A03E6F4789A1234503 /* CommunityPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = CKBE01B03E6F4789A1234503 /* CommunityPreferences.swift */; };
+		CKIDN01A01E6F4789A1234501 /* CommunityIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = CKIDN01B01E6F4789A1234501 /* CommunityIdentity.swift */; };
+		CKSHR01A01E6F4789A1234501 /* CloudKitShareService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CKSHR01B01E6F4789A1234501 /* CloudKitShareService.swift */; };
+		ORGHSL01E6F4789A12345F05 /* OrgHeatSeal.swift in Sources */ = {isa = PBXBuildFile; fileRef = ORGHSL00E6F4789A12345F05 /* OrgHeatSeal.swift */; };
+		ORGHAS01E6F4789A12345F06 /* OrgHeatAlertService.swift in Sources */ = {isa = PBXBuildFile; fileRef = ORGHAS00E6F4789A12345F06 /* OrgHeatAlertService.swift */; };
+		CKSHR01A02E6F4789A1234502 /* CloudKitShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = CKSHR01B02E6F4789A1234502 /* CloudKitShareSheet.swift */; };
+		CKSHR01A03E6F4789A1234503 /* CadenceInviteCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CKSHR01B03E6F4789A1234503 /* CadenceInviteCard.swift */; };
+		CMPSTRN01E6F4789A12345F7 /* CompoundingStrainEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CMPSTRN00E6F4789A12345F7 /* CompoundingStrainEngine.swift */; };
+		D0E1F2031E6F4789A1234570 /* MARADMINFeedClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E1F2021E6F4789A1234570 /* MARADMINFeedClient.swift */; };
+		D33977D8CA244AF7A8C0FD17 /* DigitalStopwatchClock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73D145F103AF49D68FF6319A /* DigitalStopwatchClock.swift */; };
+		D36A988D2C2A40F48A6968DC /* StravaService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B2DC398132C415FB4CE69A9 /* StravaService.swift */; };
+		D3F74F15EF834B1B925988B3 /* LapButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 266CD6F1D231469EB48016E2 /* LapButtonView.swift */; };
+		D3M0S33D01E6F4789A12345F5 /* DemoModeSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3M0S33D00E6F4789A12345F5 /* DemoModeSeeder.swift */; };
+		D4E22B5263114B8EAB548D3C /* DownloadsLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9228246AB0AE45BAA898857E /* DownloadsLibraryView.swift */; };
+		D4E5F6181E6F4789A123456A /* MediaFeedService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E5F6071E6F4789A123456A /* MediaFeedService.swift */; };
+		D52B50DB6B6A44458B545529 /* HeatFlagCondition.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4DB6383A2F24886B1CF3F04 /* HeatFlagCondition.swift */; };
+		D5E6F7081E6F4789A1234578 /* KudosOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5E6F7071E6F4789A1234578 /* KudosOverlay.swift */; };
+		DAC8F8CD9CD144719CAA8CB4 /* DSEG7Classic-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 837486B3E6324B7C9321B12E /* DSEG7Classic-Bold.ttf */; };
+		DB4C5D6E1E6F4789A123457E /* FriendsLeaderboardSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB4C5D6D1E6F4789A123457E /* FriendsLeaderboardSection.swift */; };
+		E0B5ADB47E88423F81827A38 /* RunLiveActivityWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A004DAFF381848D9A4EDFE47 /* RunLiveActivityWidget.swift */; };
+		E1F2A3B41E6F4789A1234580 /* DemoRunSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1F2A3B31E6F4789A1234580 /* DemoRunSeeder.swift */; };
+		E2F30A21F4D6442DB27E9F89 /* AudioFragments in Resources */ = {isa = PBXBuildFile; fileRef = 41A13BC8BC1D4E8D98848DBA /* AudioFragments */; };
+		E2F3A4B51E6F4789A1234581 /* TrainingPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2F3A4B41E6F4789A1234581 /* TrainingPlan.swift */; };
+		E3F4A5B61E6F4789A1234582 /* TrainingPlanCalendarExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3F4A5B51E6F4789A1234582 /* TrainingPlanCalendarExporter.swift */; };
+		E4F5A6B71E6F4789A1234583 /* AppImageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4F5A6B61E6F4789A1234583 /* AppImageStore.swift */; };
+		E5F618291E6F4789A123456B /* MediaLibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5F607181E6F4789A123456B /* MediaLibraryStore.swift */; };
+		E5F6A7B81E6F4789A1234584 /* LaunchScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5F6A7B71E6F4789A1234584 /* LaunchScreenView.swift */; };
+		E61CF17BFB954A44B720C034 /* DSEG7Classic-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DDCD55D981764893AD3996BD /* DSEG7Classic-Bold.ttf */; };
+		E684A37CE863417394FCCF2F /* NewsTickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E164427D0EB9446186B26503 /* NewsTickerView.swift */; };
+		E6F708191E6F4789A1234579 /* RunProgressChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6F708181E6F4789A1234579 /* RunProgressChartView.swift */; };
+		E6F7A8C91E6F4789A1234586 /* ServiceQuotesProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6F7A8C81E6F4789A1234586 /* ServiceQuotesProvider.swift */; };
+		E6F7A8CB1E6F4789A1234586 /* ServiceQuotesLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6F7A8CA1E6F4789A1234586 /* ServiceQuotesLibrary.swift */; };
+		E7F8A9D01E6F4789A1234587 /* DeviceStatusBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F8A9CF1E6F4789A1234587 /* DeviceStatusBarView.swift */; };
+		EA5B6C7D1E6F4789A12345F1 /* EffortAnalysisPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA5B6C7C1E6F4789A12345F1 /* EffortAnalysisPanel.swift */; };
+		EBA1B71AB9AD41F185049D4E /* ActiveRunView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D8268FA9A34716AE1BD5DE /* ActiveRunView.swift */; };
+		C754C227588AA1BE36CE9FEA /* WorkoutStepPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F042DAC5D6B9109444F3A3A /* WorkoutStepPanel.swift */; };
+		EC1B46C56C2549C083BE10A0 /* RunSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02D820FB08DB4B7888AD1BDF /* RunSettings.swift */; };
+		EC7D8E9F1E6F4789A12345F3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EC7D8E9E1E6F4789A12345F3 /* Assets.xcassets */; };
+		EF7F3349FBBC453C8E9B9E55 /* RunLiveActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 713359E76D9A40248BA05B89 /* RunLiveActivityAttributes.swift */; };
+		EXRT1ON01E6F4789A12345F6 /* ExertionScoreCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = EXRT1ON00E6F4789A12345F6 /* ExertionScoreCalculator.swift */; };
+		EXRTCOPY01E6F4789A12345F6 /* ExertionCopy.swift in Sources */ = {isa = PBXBuildFile; fileRef = EXRTCOPY00E6F4789A12345F6 /* ExertionCopy.swift */; };
+		EXRTINFO01E6F4789A1234509 /* ExertionInfoSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = EXRTINFO00E6F4789A1234509 /* ExertionInfoSheet.swift */; };
+		F00C307B38654A91866B022F /* HealthConnectStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12386A0414EE4DBE9A11796F /* HealthConnectStep.swift */; };
+		F1A2B3C41E6F4789A1234571 /* FitnessTestLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C31E6F4789A1234571 /* FitnessTestLog.swift */; };
+		F1A2B3C51E6F4789A1234572 /* RunStatsCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C61E6F4789A1234572 /* RunStatsCalculator.swift */; };
+		C0BA0001A1B2C3D4E5F60004 /* StartupPermissions.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0BA0002A1B2C3D4E5F60004 /* StartupPermissions.swift */; };
+		C0BA0001A1B2C3D4E5F60002 /* CadenceBackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0BA0002A1B2C3D4E5F60002 /* CadenceBackupService.swift */; };
+		4873E2F6A51ACBB4EFC19676 /* BackupArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62E17888E53B4B9728BBD25B /* BackupArchive.swift */; };
+		C0BA0001A1B2C3D4E5F60001 /* XLSXWorkbook.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0BA0002A1B2C3D4E5F60001 /* XLSXWorkbook.swift */; };
+		F1A2B3C71E6F4789A1234573 /* PFTCFTScoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C81E6F4789A1234573 /* PFTCFTScoring.swift */; };
+		F1A2B3C91E6F4789A1234574 /* FitnessTestLogSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3CA1E6F4789A1234574 /* FitnessTestLogSheet.swift */; };
+		F465362C826D4E6A9A4F4F18 /* TickerDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15F5E66FD0E4205A6B22482 /* TickerDataService.swift */; };
+		F708192A1E6F4789A123457A /* RunAnalysisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F70819291E6F4789A123457A /* RunAnalysisView.swift */; };
+		C4D3A0041E6F4789A12345A1 /* RunPaceCharts.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D3A0031E6F4789A12345A1 /* RunPaceCharts.swift */; };
+		F8A9B0C11E6F4789A1234590 /* EmergencyDialer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8A9B0C01E6F4789A1234590 /* EmergencyDialer.swift */; };
+		F8AA274B8B524E329C4BCDA4 /* LocalProfileRestorer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3AED86720004B6796332D13 /* LocalProfileRestorer.swift */; };
+		FRNDSHEET01E6F4789A123401 /* FriendsSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FRNDSHEET02E6F4789A123402 /* FriendsSheetView.swift */; };
+		G0AL001B01E6F4789A1234501 /* UserGoal.swift in Sources */ = {isa = PBXBuildFile; fileRef = G0AL001M01E6F4789A1234501 /* UserGoal.swift */; };
+		G0AL002B01E6F4789A1234502 /* ServiceFitnessTestCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = G0AL002M01E6F4789A1234502 /* ServiceFitnessTestCatalog.swift */; };
+		G0AL003B01E6F4789A1234503 /* GoalForecastService.swift in Sources */ = {isa = PBXBuildFile; fileRef = G0AL003M01E6F4789A1234503 /* GoalForecastService.swift */; };
+		G0AL004B01E6F4789A1234504 /* GoalProgressService.swift in Sources */ = {isa = PBXBuildFile; fileRef = G0AL004M01E6F4789A1234504 /* GoalProgressService.swift */; };
+		G0AL005B01E6F4789A1234505 /* GoalsEditorViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = G0AL005M01E6F4789A1234505 /* GoalsEditorViews.swift */; };
+		G0AL006B01E6F4789A1234506 /* GoalsPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = G0AL006M01E6F4789A1234506 /* GoalsPanel.swift */; };
+		G0AL007B01E6F4789A1234507 /* GoalsStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = G0AL007M01E6F4789A1234507 /* GoalsStep.swift */; };
+		HEATILL01E6F4789A12345F8 /* HeatIllnessEducation.swift in Sources */ = {isa = PBXBuildFile; fileRef = HEATILL00E6F4789A12345F8 /* HeatIllnessEducation.swift */; };
+		EXCHKN01E6F4789A12345F04 /* ExertionCheckIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = EXCHKN00E6F4789A12345F04 /* ExertionCheckIn.swift */; };
+		RECSIG01E6F4789A12345F05 /* RecoverySignals.swift in Sources */ = {isa = PBXBuildFile; fileRef = RECSIG00E6F4789A12345F05 /* RecoverySignals.swift */; };
+		HZNMDL01E6F4789A12345F01 /* HeatHorizonModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = HZNMDL00E6F4789A12345F01 /* HeatHorizonModel.swift */; };
+		EXPIPE01E6F4789A12345F02 /* ExertionPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = EXPIPE00E6F4789A12345F02 /* ExertionPipeline.swift */; };
+		EXHIST01E6F4789A12345F03 /* ExertionHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = EXHIST00E6F4789A12345F03 /* ExertionHistory.swift */; };
+		HKWK0UT02E6F4789A12345F2 /* HealthKitWorkoutService.swift in Sources */ = {isa = PBXBuildFile; fileRef = HKWK0UT01E6F4789A12345F2 /* HealthKitWorkoutService.swift */; };
+		LOCWIPE02E6F4789A1234501 /* LocalAccountWipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = LOCWIPE01E6F4789A1234501 /* LocalAccountWipe.swift */; };
+		M0T10N020E6F4789A12345F1 /* MotionActivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = M0T10N010E6F4789A12345F1 /* MotionActivityService.swift */; };
+		MAPRRT02E6F4789A1234505 /* PlannedRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = MAPRRT01E6F4789A1234505 /* PlannedRoute.swift */; };
+		MAPRRT04E6F4789A1234506 /* RoutePlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MAPRRT03E6F4789A1234506 /* RoutePlannerView.swift */; };
+		MAPRTE02E6F4789A1234504 /* CadenceRouteMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = MAPRTE01E6F4789A1234504 /* CadenceRouteMap.swift */; };
+		C0BA0001A1B2C3D4E5F60003 /* KeyboardDismissal.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0BA0002A1B2C3D4E5F60003 /* KeyboardDismissal.swift */; };
+		MAPWBGV02E6F4789A1234503 /* SharedMapBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MAPWBGV01E6F4789A1234503 /* SharedMapBackgroundView.swift */; };
+		MAPWCTL02E6F4789A1234502 /* SharedMapWorldController.swift in Sources */ = {isa = PBXBuildFile; fileRef = MAPWCTL01E6F4789A1234502 /* SharedMapWorldController.swift */; };
+		MAPWLOC02E6F4789A1234501 /* MapWorldLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = MAPWLOC01E6F4789A1234501 /* MapWorldLocation.swift */; };
+		MSGFRM02E6F4789A1234501 /* Messages.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = MSGFRM01E6F4789A1234501 /* Messages.framework */; };
+		MSGUI02E6F4789A1234501 /* MessageUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = MSGUI01E6F4789A1234501 /* MessageUI.framework */; };
+		N0T1NBX02E6F4789A12345F1 /* NotificationInboxStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = N0T1NBX01E6F4789A12345F1 /* NotificationInboxStore.swift */; };
+		N0T1NBX04E6F4789A12345F2 /* NotificationInboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = N0T1NBX03E6F4789A12345F2 /* NotificationInboxView.swift */; };
+		O1N2O3B402E6F4789A12345A4 /* OnboardingAccountStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = O1N2O3T402E6F4789A1234599 /* OnboardingAccountStep.swift */; };
+		O1N2O3B403E6F4789A12345A5 /* ProfileAvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = O1N2O3T403E6F4789A12345A0 /* ProfileAvatarView.swift */; };
+		O1N2O3B404E6F4789A12345A6 /* OrganizationModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = O1N2O3T404E6F4789A12345A1 /* OrganizationModels.swift */; };
+		O1N2O3B405E6F4789A12345A7 /* OrganizationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = O1N2O3T405E6F4789A12345A2 /* OrganizationView.swift */; };
+		OBRZC20B01E6F4789A12345F4 /* Obrazec-2.0.otf in Resources */ = {isa = PBXBuildFile; fileRef = OBRZC20R01E6F4789A12345F4 /* Obrazec-2.0.otf */; };
+		OFFLQUE01E6F4789A12345FB /* OfflineUploadQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = OFFLQUE00E6F4789A12345FB /* OfflineUploadQueue.swift */; };
+		ORGEXPT02E6F4789A1234501 /* OrganizationExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = ORGEXPT01E6F4789A1234501 /* OrganizationExportService.swift */; };
+		ORGSTRN01E6F4789A12345F9 /* OrganizationStrainAnalytics.swift in Sources */ = {isa = PBXBuildFile; fileRef = ORGSTRN00E6F4789A12345F9 /* OrganizationStrainAnalytics.swift */; };
+		ORGSTRV01E6F4789A12345FA /* OrganizationStrainViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = ORGSTRV00E6F4789A12345FA /* OrganizationStrainViews.swift */; };
+		PRIVDIS01E6F4789A1234501 /* PrivacyDisclosureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = PRIVDIS02E6F4789A1234502 /* PrivacyDisclosureView.swift */; };
+		PRIVINF02E6F4789A1234501 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = PRIVINF01E6F4789A1234501 /* PrivacyInfo.xcprivacy */; };
+		W1DG3PUB02E6F4789A12345A2 /* WidgetSnapshotPublisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = W1DG3PUB01E6F4789A12345A2 /* WidgetSnapshotPublisher.swift */; };
+		W1DG3TSN02E6F4789A12345A1 /* WidgetSnapshotStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = W1DG3TSN01E6F4789A12345A1 /* WidgetSnapshotStore.swift */; };
+		W1DG3TSN03E6F4789A12345A1 /* WidgetSnapshotStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = W1DG3TSN01E6F4789A12345A1 /* WidgetSnapshotStore.swift */; };
+		WPRIVINF02E6F4789A1234501 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = WPRIVINF01E6F4789A1234501 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2A048F8044F94032A74476CC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 38485AFB65E247D8A11381BB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A019E0FC2CE3401388C1D437;
+			remoteInfo = CadenceLiveActivityExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E8E25DFDD1D34DEF8F92E64A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				059BC09F3CB14F539AA5CDAD /* CadenceLiveActivityExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		W1DG3FET01E6F4789A12345A9 /* WidgetNewsFetcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetNewsFetcher.swift; sourceTree = "<group>"; };
+		W1DG3VEW01E6F4789A12345A8 /* CadenceHomeWidgetViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CadenceHomeWidgetViews.swift; sourceTree = "<group>"; };
+		W1DG3NWS01E6F4789A12345B1 /* CadenceHomeWidgetNewsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CadenceHomeWidgetNewsViews.swift; sourceTree = "<group>"; };
+		W1DG3RUN01E6F4789A12345B2 /* CadenceHomeWidgetRunViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CadenceHomeWidgetRunViews.swift; sourceTree = "<group>"; };
+		W1DG3UNT01E6F4789A12345B3 /* CadenceHomeWidgetUnitViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CadenceHomeWidgetUnitViews.swift; sourceTree = "<group>"; };
+		W1DG3HOM01E6F4789A12345A7 /* CadenceHomeWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CadenceHomeWidget.swift; sourceTree = "<group>"; };
+		W1DG3CAT01E6F4789A12345A4 /* WidgetNewsCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = WidgetNewsCatalog.swift; path = Cadence/Shared/WidgetNewsCatalog.swift; sourceTree = SOURCE_ROOT; };
+		02D820FB08DB4B7888AD1BDF /* RunSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunSettings.swift; sourceTree = "<group>"; };
+		03E1B74A0EC94890B5A6BF1A /* ProfileStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStep.swift; sourceTree = "<group>"; };
+		07D8268FA9A34716AE1BD5DE /* ActiveRunView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveRunView.swift; sourceTree = "<group>"; };
+		0F042DAC5D6B9109444F3A3A /* WorkoutStepPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutStepPanel.swift; sourceTree = "<group>"; };
+		0B2DC398132C415FB4CE69A9 /* StravaService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StravaService.swift; sourceTree = "<group>"; };
+		12386A0414EE4DBE9A11796F /* HealthConnectStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthConnectStep.swift; sourceTree = "<group>"; };
+		12EA311D11F3476386EEC246 /* AppleMusicWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleMusicWidget.swift; sourceTree = "<group>"; };
+		227071E6716A4249AF5E688E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		24F6703C0AC64302BFD9C080 /* MusicFadeController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicFadeController.swift; sourceTree = "<group>"; };
+		266CD6F1D231469EB48016E2 /* LapButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LapButtonView.swift; sourceTree = "<group>"; };
+		270DAE244EAC43BEA797FC71 /* RunSettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunSettingsSheet.swift; sourceTree = "<group>"; };
+		2AA73EBD6FD942F8BF5A85DB /* PushRegistration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PushRegistration.swift; path = Cadence/Services/Community/PushRegistration.swift; sourceTree = SOURCE_ROOT; };
+		37D6D0981E6D4038884044A2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		410113E42BB844E8B5A2F84C /* CadenceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CadenceApp.swift; sourceTree = "<group>"; };
+		41A13BC8BC1D4E8D98848DBA /* AudioFragments */ = {isa = PBXFileReference; lastKnownFileType = folder; path = AudioFragments; sourceTree = "<group>"; };
+		4C5393158CB24F1E956DDDB7 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		4DB277BC31E1401985A5E012 /* RecruiterStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecruiterStep.swift; sourceTree = "<group>"; };
+		4F4662EB708E4F03BB9939F3 /* FragmentAnnouncer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FragmentAnnouncer.swift; sourceTree = "<group>"; };
+		515C354B894E4B18A7735E7F /* RunSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunSession.swift; sourceTree = "<group>"; };
+		53ACA0CDC3E8494CAD997870 /* ConfigureRunMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigureRunMenuView.swift; sourceTree = "<group>"; };
+		A78BB114DC5B9AD15BA754AC /* SharedWorkoutImportSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedWorkoutImportSheet.swift; sourceTree = "<group>"; };
+		988ED58C9A8B1FAD8CC73428 /* UnitWorkoutViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnitWorkoutViews.swift; sourceTree = "<group>"; };
+		173A4B190F992267FBE50A98 /* HIITFormatSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HIITFormatSection.swift; sourceTree = "<group>"; };
+		54318CE218074874B9E32EE2 /* PersonalRecordsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalRecordsView.swift; sourceTree = "<group>"; };
+		5761E672FEBC453FA2FFBAF7 /* SettingsIconButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsIconButton.swift; sourceTree = "<group>"; };
+		67240836B26D4587A7957DE9 /* OnboardingFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingFlowView.swift; sourceTree = "<group>"; };
+		6E7EF6C15BFE4094B9194899 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6EC8AB1CE87B4DB5885FE688 /* ProfileIconButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileIconButton.swift; sourceTree = "<group>"; };
+		713359E76D9A40248BA05B89 /* RunLiveActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunLiveActivityAttributes.swift; sourceTree = "<group>"; };
+		7312CD9722E74EE597002C0F /* EffortRatingSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EffortRatingSheet.swift; sourceTree = "<group>"; };
+		73D145F103AF49D68FF6319A /* DigitalStopwatchClock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DigitalStopwatchClock.swift; path = Cadence/Components/DigitalStopwatchClock.swift; sourceTree = SOURCE_ROOT; };
+		75B708AE6B8A4EF8BE7A693B /* UserTypeStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserTypeStep.swift; sourceTree = "<group>"; };
+		7707FE73B4FD49039483D046 /* CommunitySyncCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CommunitySyncCoordinator.swift; path = Cadence/Services/Community/CommunitySyncCoordinator.swift; sourceTree = SOURCE_ROOT; };
+		78E6B8F381D84844BDD89838 /* RunModePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunModePicker.swift; sourceTree = "<group>"; };
+		7B0120D065C54B14B3A76620 /* LiveActivityIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityIntents.swift; sourceTree = "<group>"; };
+		81B50515FC9A4FCA933D6836 /* RootPagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootPagerView.swift; sourceTree = "<group>"; };
+		837486B3E6324B7C9321B12E /* DSEG7Classic-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DSEG7Classic-Bold.ttf"; sourceTree = "<group>"; };
+		88B5C19D8E294F8B84DA4671 /* Cadence.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Cadence.xcconfig; path = Config/Cadence.xcconfig; sourceTree = SOURCE_ROOT; };
+		8F4A645FD4084072872D0FB9 /* RunPlannerSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunPlannerSection.swift; sourceTree = "<group>"; };
+		917C7ED155C045BD86968064 /* SignInGateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SignInGateView.swift; path = Cadence/Features/Auth/SignInGateView.swift; sourceTree = SOURCE_ROOT; };
+		9228246AB0AE45BAA898857E /* DownloadsLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadsLibraryView.swift; sourceTree = "<group>"; };
+		955C730624764DB4AFA0D46D /* ProfileSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileSheetView.swift; sourceTree = "<group>"; };
+		9A84B0E331F84B30AC453D9C /* CadenceLiveActivityExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CadenceLiveActivityExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A004DAFF381848D9A4EDFE47 /* RunLiveActivityWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunLiveActivityWidget.swift; sourceTree = "<group>"; };
+		A15F5E66FD0E4205A6B22482 /* TickerDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TickerDataService.swift; sourceTree = "<group>"; };
+		A19C458061E948B38732F239 /* RunTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunTracker.swift; sourceTree = "<group>"; };
+		E89F049B1E561331B16AC4C2 /* WorkoutExecutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutExecutor.swift; sourceTree = "<group>"; };
+		00CA836C3AB66D6B6B7CFB9A /* WorkoutSetRunners.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutSetRunners.swift; sourceTree = "<group>"; };
+		8C01EE9AD6FBF6D1FAAC66C3 /* WorkoutVoiceCues.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutVoiceCues.swift; sourceTree = "<group>"; };
+		B2322458EBE206A23B71FE96 /* ExerciseCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseCatalog.swift; sourceTree = "<group>"; };
+		7E00A1706EECE6C39AA8DD2D /* WorkoutRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutRequest.swift; sourceTree = "<group>"; };
+		889BABC270D3D602460D114F /* WorkoutGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutGenerator.swift; sourceTree = "<group>"; };
+		ED680330B6AB5086725C3147 /* CalisthenicsWorkoutBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalisthenicsWorkoutBuilder.swift; sourceTree = "<group>"; };
+		EE2D16CAECCC87A40D0E9990 /* RunWorkoutBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunWorkoutBuilder.swift; sourceTree = "<group>"; };
+		BC23C8C120123889E88F23DB /* WorkoutTimeEstimate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutTimeEstimate.swift; sourceTree = "<group>"; };
+		C2C1533C84459967CABE28D7 /* WorkoutTweaks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutTweaks.swift; sourceTree = "<group>"; };
+		EC43520ED5AFBCA80B9C7F46 /* WorkoutBuilderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutBuilderView.swift; sourceTree = "<group>"; };
+		4713E8FB87D1494B65E6FBE3 /* WorkoutBuilderInputs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutBuilderInputs.swift; sourceTree = "<group>"; };
+		A1B2C3D401BRANCHTHM00 /* BranchTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BranchTheme.swift; sourceTree = "<group>"; };
+		3CCE89DFE4448A086A6E6 /* CadenceLightSkin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CadenceLightSkin.swift; sourceTree = "<group>"; };
+		A1B2C3D401SERVICEBR00 /* ServiceBranch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceBranch.swift; sourceTree = "<group>"; };
+		A1B2C3D401SVCBRSTP00 /* ServiceBranchStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceBranchStep.swift; sourceTree = "<group>"; };
+		A1B2C3D41E6F4789A1234567 /* RunAppIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunAppIntents.swift; sourceTree = "<group>"; };
+		A1B2C3D71E6F4789A1234591 /* NotificationPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPreferences.swift; sourceTree = "<group>"; };
+		A1B2C3D91E6F4789A1234592 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		A1B2C3DB1E6F4789A1234593 /* CheckInEvaluator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInEvaluator.swift; sourceTree = "<group>"; };
+		A1B2C3DD1E6F4789A1234594 /* NotificationPreferencesSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPreferencesSection.swift; sourceTree = "<group>"; };
+		A2B3C4D41E6F4789A1234575 /* RunRouteAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunRouteAnalyzer.swift; sourceTree = "<group>"; };
+		A2B3C4D41E6F4789A1234590 /* AutoPauseGuard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoPauseGuard.swift; sourceTree = "<group>"; };
+		4271827A5F5EE764CFFC117F /* BranchFitnessScoring.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BranchFitnessScoring.swift; sourceTree = "<group>"; };
+		9F7BBA4468B25887F9F65FDB /* SpecialtyFitnessTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpecialtyFitnessTests.swift; sourceTree = "<group>"; };
+		C4D3A0011E6F4789A12345A1 /* RunAnalysisModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunAnalysisModel.swift; sourceTree = "<group>"; };
+		A3180601E7D24BCFB941CBD8 /* CadenceTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CadenceTheme.swift; sourceTree = "<group>"; };
+		A4DB6383A2F24886B1CF3F04 /* HeatFlagCondition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeatFlagCondition.swift; sourceTree = "<group>"; };
+		A5A3BCCD24474F7FB4942301 /* CadenceLiveActivityBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CadenceLiveActivityBundle.swift; sourceTree = "<group>"; };
+		A7B8C9CF1E6F4789A123456D /* NewsFeedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsFeedStore.swift; sourceTree = "<group>"; };
+		A8192A3A1E6F4789A123457B /* FitnessCalculatorPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessCalculatorPanel.swift; sourceTree = "<group>"; };
+		AMUSIC00E6F4789A12345FB /* AppleMusicPlayerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleMusicPlayerService.swift; sourceTree = "<group>"; };
+		AMUSIC02E6F4789A12345FB /* AppleMusicBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleMusicBrowserView.swift; sourceTree = "<group>"; };
+		B09E1AD817574EBB8722DAF0 /* BeginButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeginButtonView.swift; sourceTree = "<group>"; };
+		B1C2D3E401E6F4789A12345B0 /* APIConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIConfiguration.swift; sourceTree = "<group>"; };
+		B1C2D3E402E6F4789A12345B1 /* CadenceAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CadenceAPIClient.swift; sourceTree = "<group>"; };
+		B1C2D3E403E6F4789A12345B2 /* AuthSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthSessionManager.swift; sourceTree = "<group>"; };
+		B1C2D3E404E6F4789A12345B3 /* CommunityConfig.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = CommunityConfig.plist; sourceTree = "<group>"; };
+		B2C3D4DE1E6F4789A1234595 /* WorkoutStartCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutStartCoordinator.swift; sourceTree = "<group>"; };
+		B2C3D4E01E6F4789A1234596 /* WorkoutMediaWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutMediaWidget.swift; sourceTree = "<group>"; };
+		B2C3D4E51E6F4789A1234568 /* RunActionCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunActionCoordinator.swift; sourceTree = "<group>"; };
+		B3C4D5E51E6F4789A1234576 /* SlideUpPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideUpPanel.swift; sourceTree = "<group>"; };
+		B7A1C2D3E4F5061728394A5B /* RunTracker+LiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RunTracker+LiveActivity.swift"; sourceTree = "<group>"; };
+		B8C9D0E01E6F4789A123456E /* RSSFeedParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RSSFeedParser.swift; sourceTree = "<group>"; };
+		B92A3B4B1E6F4789A123457C /* FitnessLogPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessLogPanel.swift; sourceTree = "<group>"; };
+		BD8AFEDB6DA441A5A97DF0A3 /* RunConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunConfiguration.swift; sourceTree = "<group>"; };
+		8B1140B86A77B4B6E31EAF84 /* WorkoutShare.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutShare.swift; sourceTree = "<group>"; };
+		37E70873AB680AF23EA5DCB2 /* WorkoutBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutBoard.swift; sourceTree = "<group>"; };
+		30B5B1F085504B5406E03240 /* Base64URL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Base64URL.swift; sourceTree = "<group>"; };
+		A4B7E394AFEE22B20607FCFE /* WorkoutResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutResult.swift; sourceTree = "<group>"; };
+		26B73208581932B4E00B20E9 /* WorkoutSpec+Legacy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WorkoutSpec+Legacy.swift"; sourceTree = "<group>"; };
+		0F8183FD945A36C3751BF4FF /* RunConfiguration+Health.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RunConfiguration+Health.swift"; sourceTree = "<group>"; };
+		2F0933369D924D68BAA745A0 /* WorkoutSpec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutSpec.swift; sourceTree = "<group>"; };
+		BF0DD7FFAD1C4BA39CD69BE5 /* Cadence.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Cadence.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF88AA7F5CBB4DEEA913E62E /* RunSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunSummaryView.swift; sourceTree = "<group>"; };
+		C0ACHSPK01E6F4789A12345F0 /* CoachSpeechEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachSpeechEngine.swift; sourceTree = "<group>"; };
+		C166DA381987483A8721E44F /* DeepLinkRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DeepLinkRouter.swift; path = Cadence/Services/Community/DeepLinkRouter.swift; sourceTree = SOURCE_ROOT; };
+		C1A20BCE8B484DD98A8A83B6 /* SavedWorkout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedWorkout.swift; sourceTree = "<group>"; };
+		C3D4E5F61E6F4789A1234569 /* MediaItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaItem.swift; sourceTree = "<group>"; };
+		C4D3HAPT01E6F4789A12345H1 /* CadenceHaptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CadenceHaptics.swift; sourceTree = "<group>"; };
+		C4D3NCE00CADENCEBRND00 /* CadenceBrand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CadenceBrand.swift; sourceTree = "<group>"; };
+		C4D3NCE00CREATEORG000 /* CreateOrganizationSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateOrganizationSheet.swift; sourceTree = "<group>"; };
+		C4D5E6131E6F4789A1234598 /* WorkoutMediaPickerMenus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutMediaPickerMenus.swift; sourceTree = "<group>"; };
+		C4D5E6151E6F4789A1234599 /* LandingPageLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandingPageLayout.swift; sourceTree = "<group>"; };
+		C4D5E6F61E6F4789A1234577 /* RunFormatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunFormatters.swift; sourceTree = "<group>"; };
+		C6B16F4EDCC3439E8E1D34E0 /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
+		C9D0E1F11E6F4789A123456F /* ArticleContentFetcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleContentFetcher.swift; sourceTree = "<group>"; };
+		CA3B4C5C1E6F4789A123457D /* RecentRunsPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentRunsPanel.swift; sourceTree = "<group>"; };
+		CCCB41DB13384CA1B75D6596 /* OCONUSRouteObfuscator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCONUSRouteObfuscator.swift; sourceTree = "<group>"; };
+		CKBE01B01E6F4789A1234501 /* CommunityBackend.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CommunityBackend.swift; path = Cadence/Services/Community/CommunityBackend.swift; sourceTree = SOURCE_ROOT; };
+		CKBE01B02E6F4789A1234502 /* CloudKitCommunityBackend.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CloudKitCommunityBackend.swift; path = Cadence/Services/Community/CloudKitCommunityBackend.swift; sourceTree = SOURCE_ROOT; };
+		CKBE01B03E6F4789A1234503 /* CommunityPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CommunityPreferences.swift; path = Cadence/Services/Community/CommunityPreferences.swift; sourceTree = SOURCE_ROOT; };
+		CKIDN01B01E6F4789A1234501 /* CommunityIdentity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CommunityIdentity.swift; path = Cadence/Services/Community/CommunityIdentity.swift; sourceTree = SOURCE_ROOT; };
+		CKSHR01B01E6F4789A1234501 /* CloudKitShareService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CloudKitShareService.swift; path = Cadence/Services/Community/CloudKitShareService.swift; sourceTree = SOURCE_ROOT; };
+		ORGHSL00E6F4789A12345F05 /* OrgHeatSeal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OrgHeatSeal.swift; path = Cadence/Services/Community/OrgHeatSeal.swift; sourceTree = SOURCE_ROOT; };
+		ORGHAS00E6F4789A12345F06 /* OrgHeatAlertService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OrgHeatAlertService.swift; path = Cadence/Services/Community/OrgHeatAlertService.swift; sourceTree = SOURCE_ROOT; };
+		CKSHR01B02E6F4789A1234502 /* CloudKitShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CloudKitShareSheet.swift; path = Cadence/Services/Community/CloudKitShareSheet.swift; sourceTree = SOURCE_ROOT; };
+		CKSHR01B03E6F4789A1234503 /* CadenceInviteCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CadenceInviteCard.swift; path = Cadence/Services/Community/CadenceInviteCard.swift; sourceTree = SOURCE_ROOT; };
+		CMPSTRN00E6F4789A12345F7 /* CompoundingStrainEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompoundingStrainEngine.swift; sourceTree = "<group>"; };
+		D0E1F2021E6F4789A1234570 /* MARADMINFeedClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MARADMINFeedClient.swift; sourceTree = "<group>"; };
+		D2B6B1C87FF7428EABF6105D /* FriendsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FriendsRepository.swift; path = Cadence/Services/Community/FriendsRepository.swift; sourceTree = SOURCE_ROOT; };
+		D3M0S33D00E6F4789A12345F5 /* DemoModeSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoModeSeeder.swift; sourceTree = "<group>"; };
+		D45D27C7D01345CB860B8449 /* LandingPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandingPageView.swift; sourceTree = "<group>"; };
+		D4E5F6071E6F4789A123456A /* MediaFeedService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaFeedService.swift; sourceTree = "<group>"; };
+		D53EE73708DB4F90AC66D20E /* OrganizationRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OrganizationRepository.swift; path = Cadence/Services/Community/OrganizationRepository.swift; sourceTree = SOURCE_ROOT; };
+		CB727E4E645413E8D4EC2241 /* OrgWorkoutBoardService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OrgWorkoutBoardService.swift; path = Cadence/Services/Community/OrgWorkoutBoardService.swift; sourceTree = SOURCE_ROOT; };
+		D5E6F7071E6F4789A1234578 /* KudosOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KudosOverlay.swift; sourceTree = "<group>"; };
+		D6BD9D1CF72347D2A0BD5E41 /* RunLiveActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunLiveActivityAttributes.swift; sourceTree = "<group>"; };
+		DB4C5D6D1E6F4789A123457E /* FriendsLeaderboardSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendsLeaderboardSection.swift; sourceTree = "<group>"; };
+		DC084A836B1D4870ADDD6926 /* RunSummaryUploader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RunSummaryUploader.swift; path = Cadence/Services/Community/RunSummaryUploader.swift; sourceTree = SOURCE_ROOT; };
+		DDCD55D981764893AD3996BD /* DSEG7Classic-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "DSEG7Classic-Bold.ttf"; path = "Cadence/Resources/Fonts/DSEG7Classic-Bold.ttf"; sourceTree = SOURCE_ROOT; };
+		E164427D0EB9446186B26503 /* NewsTickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsTickerView.swift; sourceTree = "<group>"; };
+		E1F2A3B31E6F4789A1234580 /* DemoRunSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoRunSeeder.swift; sourceTree = "<group>"; };
+		E2F3A4B41E6F4789A1234581 /* TrainingPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingPlan.swift; sourceTree = "<group>"; };
+		E3F4A5B51E6F4789A1234582 /* TrainingPlanCalendarExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingPlanCalendarExporter.swift; sourceTree = "<group>"; };
+		E4F5A6B61E6F4789A1234583 /* AppImageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppImageStore.swift; sourceTree = "<group>"; };
+		E5F607181E6F4789A123456B /* MediaLibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaLibraryStore.swift; sourceTree = "<group>"; };
+		E5F6A7B71E6F4789A1234584 /* LaunchScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchScreenView.swift; sourceTree = "<group>"; };
+		E62A8321DDBB4CB1966BEF62 /* AnnouncementBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnouncementBuilder.swift; sourceTree = "<group>"; };
+		E6F708181E6F4789A1234579 /* RunProgressChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunProgressChartView.swift; sourceTree = "<group>"; };
+		E6F7A8C81E6F4789A1234586 /* ServiceQuotesProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceQuotesProvider.swift; sourceTree = "<group>"; };
+		E6F7A8CA1E6F4789A1234586 /* ServiceQuotesLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceQuotesLibrary.swift; sourceTree = "<group>"; };
+		E7F8A9CF1E6F4789A1234587 /* DeviceStatusBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceStatusBarView.swift; sourceTree = "<group>"; };
+		E89C2D2242EB4DCD98ED77AD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EA5B6C7C1E6F4789A12345F1 /* EffortAnalysisPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EffortAnalysisPanel.swift; sourceTree = "<group>"; };
+		EC7D8E9E1E6F4789A12345F3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EDE41616800749C997248C75 /* RunLiveActivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunLiveActivityManager.swift; sourceTree = "<group>"; };
+		EXRT1ON00E6F4789A12345F6 /* ExertionScoreCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExertionScoreCalculator.swift; sourceTree = "<group>"; };
+		EXRTCOPY00E6F4789A12345F6 /* ExertionCopy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExertionCopy.swift; sourceTree = "<group>"; };
+		EXRTINFO00E6F4789A1234509 /* ExertionInfoSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExertionInfoSheet.swift; sourceTree = "<group>"; };
+		F1A2B3C31E6F4789A1234571 /* FitnessTestLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessTestLog.swift; sourceTree = "<group>"; };
+		F1A2B3C61E6F4789A1234572 /* RunStatsCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunStatsCalculator.swift; sourceTree = "<group>"; };
+		C0BA0002A1B2C3D4E5F60004 /* StartupPermissions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartupPermissions.swift; sourceTree = "<group>"; };
+		C0BA0002A1B2C3D4E5F60002 /* CadenceBackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CadenceBackupService.swift; sourceTree = "<group>"; };
+		62E17888E53B4B9728BBD25B /* BackupArchive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupArchive.swift; sourceTree = "<group>"; };
+		C0BA0002A1B2C3D4E5F60001 /* XLSXWorkbook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XLSXWorkbook.swift; sourceTree = "<group>"; };
+		F1A2B3C81E6F4789A1234573 /* PFTCFTScoring.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PFTCFTScoring.swift; sourceTree = "<group>"; };
+		F1A2B3CA1E6F4789A1234574 /* FitnessTestLogSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessTestLogSheet.swift; sourceTree = "<group>"; };
+		F3AED86720004B6796332D13 /* LocalProfileRestorer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LocalProfileRestorer.swift; path = Cadence/Services/LocalProfileRestorer.swift; sourceTree = SOURCE_ROOT; };
+		F444E5A8FC8C7445BAF53 /* StrainFlameBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StrainFlameBadge.swift; path = Cadence/Components/StrainFlameBadge.swift; sourceTree = SOURCE_ROOT; };
+		F519C8046F8864929B9C8 /* ServiceBranchPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ServiceBranchPickerView.swift; path = Cadence/Features/LandingPage/ServiceBranchPickerView.swift; sourceTree = SOURCE_ROOT; };
+		AD1515085ABE1B23CF5A1 /* DefaultSkinServiceSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DefaultSkinServiceSheet.swift; path = Cadence/Features/LandingPage/DefaultSkinServiceSheet.swift; sourceTree = SOURCE_ROOT; };
+		F70819291E6F4789A123457A /* RunAnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunAnalysisView.swift; sourceTree = "<group>"; };
+		C4D3A0031E6F4789A12345A1 /* RunPaceCharts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunPaceCharts.swift; sourceTree = "<group>"; };
+		F7B96E6E07DA74929A3B6 /* OrganizationRosterSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OrganizationRosterSheet.swift; path = Cadence/Features/Organization/OrganizationRosterSheet.swift; sourceTree = SOURCE_ROOT; };
+		F8A9B0C01E6F4789A1234590 /* EmergencyDialer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyDialer.swift; sourceTree = "<group>"; };
+		FB9377802EDC4417A45794AD /* PasswordRequirementsChecklist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PasswordRequirementsChecklist.swift; path = Cadence/Features/Auth/PasswordRequirementsChecklist.swift; sourceTree = SOURCE_ROOT; };
+		FDC96F39130D491E9BC96357 /* NewsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsView.swift; sourceTree = "<group>"; };
+		FE57918125434B6FAC61A54C /* PaceCoach.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaceCoach.swift; sourceTree = "<group>"; };
+		FRNDSHEET02E6F4789A123402 /* FriendsSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FriendsSheetView.swift; path = Cadence/Features/LandingPage/FriendsSheetView.swift; sourceTree = SOURCE_ROOT; };
+		G0AL001M01E6F4789A1234501 /* UserGoal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserGoal.swift; sourceTree = "<group>"; };
+		G0AL002M01E6F4789A1234502 /* ServiceFitnessTestCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceFitnessTestCatalog.swift; sourceTree = "<group>"; };
+		G0AL003M01E6F4789A1234503 /* GoalForecastService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalForecastService.swift; sourceTree = "<group>"; };
+		G0AL004M01E6F4789A1234504 /* GoalProgressService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalProgressService.swift; sourceTree = "<group>"; };
+		G0AL005M01E6F4789A1234505 /* GoalsEditorViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsEditorViews.swift; sourceTree = "<group>"; };
+		G0AL006M01E6F4789A1234506 /* GoalsPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsPanel.swift; sourceTree = "<group>"; };
+		G0AL007M01E6F4789A1234507 /* GoalsStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsStep.swift; sourceTree = "<group>"; };
+		HEATILL00E6F4789A12345F8 /* HeatIllnessEducation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeatIllnessEducation.swift; sourceTree = "<group>"; };
+		EXCHKN00E6F4789A12345F04 /* ExertionCheckIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExertionCheckIn.swift; sourceTree = "<group>"; };
+		RECSIG00E6F4789A12345F05 /* RecoverySignals.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoverySignals.swift; sourceTree = "<group>"; };
+		HZNMDL00E6F4789A12345F01 /* HeatHorizonModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeatHorizonModel.swift; sourceTree = "<group>"; };
+		EXPIPE00E6F4789A12345F02 /* ExertionPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExertionPipeline.swift; sourceTree = "<group>"; };
+		EXHIST00E6F4789A12345F03 /* ExertionHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExertionHistory.swift; sourceTree = "<group>"; };
+		HKWK0UT01E6F4789A12345F2 /* HealthKitWorkoutService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitWorkoutService.swift; sourceTree = "<group>"; };
+		LOCWIPE01E6F4789A1234501 /* LocalAccountWipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LocalAccountWipe.swift; path = Cadence/Services/Community/LocalAccountWipe.swift; sourceTree = SOURCE_ROOT; };
+		M0T10N010E6F4789A12345F1 /* MotionActivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionActivityService.swift; sourceTree = "<group>"; };
+		MAPRRT01E6F4789A1234505 /* PlannedRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannedRoute.swift; sourceTree = "<group>"; };
+		MAPRRT03E6F4789A1234506 /* RoutePlannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutePlannerView.swift; sourceTree = "<group>"; };
+		MAPRTE01E6F4789A1234504 /* CadenceRouteMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CadenceRouteMap.swift; sourceTree = "<group>"; };
+		C0BA0002A1B2C3D4E5F60003 /* KeyboardDismissal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardDismissal.swift; sourceTree = "<group>"; };
+		MAPWBGV01E6F4789A1234503 /* SharedMapBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedMapBackgroundView.swift; sourceTree = "<group>"; };
+		MAPWCTL01E6F4789A1234502 /* SharedMapWorldController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedMapWorldController.swift; sourceTree = "<group>"; };
+		MAPWLOC01E6F4789A1234501 /* MapWorldLocation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapWorldLocation.swift; sourceTree = "<group>"; };
+		MSGFRM01E6F4789A1234501 /* Messages.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Messages.framework; path = System/Library/Frameworks/Messages.framework; sourceTree = SDKROOT; };
+		MSGUI01E6F4789A1234501 /* MessageUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MessageUI.framework; path = System/Library/Frameworks/MessageUI.framework; sourceTree = SDKROOT; };
+		N0T1NBX01E6F4789A12345F1 /* NotificationInboxStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NotificationInboxStore.swift; path = Cadence/Services/Community/NotificationInboxStore.swift; sourceTree = SOURCE_ROOT; };
+		N0T1NBX03E6F4789A12345F2 /* NotificationInboxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationInboxView.swift; sourceTree = "<group>"; };
+		O1N2O3T402E6F4789A1234599 /* OnboardingAccountStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingAccountStep.swift; sourceTree = "<group>"; };
+		O1N2O3T403E6F4789A12345A0 /* ProfileAvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileAvatarView.swift; sourceTree = "<group>"; };
+		O1N2O3T404E6F4789A12345A1 /* OrganizationModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrganizationModels.swift; sourceTree = "<group>"; };
+		O1N2O3T405E6F4789A12345A2 /* OrganizationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrganizationView.swift; sourceTree = "<group>"; };
+		OBRZC20R01E6F4789A12345F4 /* Obrazec-2.0.otf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "Obrazec-2.0.otf"; path = "Cadence/Resources/Fonts/Obrazec-2.0.otf"; sourceTree = SOURCE_ROOT; };
+		OFFLQUE00E6F4789A12345FB /* OfflineUploadQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OfflineUploadQueue.swift; path = Cadence/Services/Community/OfflineUploadQueue.swift; sourceTree = SOURCE_ROOT; };
+		ORGEXPT01E6F4789A1234501 /* OrganizationExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OrganizationExportService.swift; path = Cadence/Services/Community/OrganizationExportService.swift; sourceTree = SOURCE_ROOT; };
+		ORGSTRN00E6F4789A12345F9 /* OrganizationStrainAnalytics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrganizationStrainAnalytics.swift; sourceTree = "<group>"; };
+		ORGSTRV00E6F4789A12345FA /* OrganizationStrainViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrganizationStrainViews.swift; sourceTree = "<group>"; };
+		PRIVDIS02E6F4789A1234502 /* PrivacyDisclosureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyDisclosureView.swift; sourceTree = "<group>"; };
+		PRIVINF01E6F4789A1234501 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		W1DG3PUB01E6F4789A12345A2 /* WidgetSnapshotPublisher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshotPublisher.swift; sourceTree = "<group>"; };
+		W1DG3TSN01E6F4789A12345A1 /* WidgetSnapshotStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = WidgetSnapshotStore.swift; path = Cadence/Shared/WidgetSnapshotStore.swift; sourceTree = SOURCE_ROOT; };
+		WPRIVINF01E6F4789A1234501 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = CadenceLiveActivity/PrivacyInfo.xcprivacy; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1589504F95CA45A59CA09B6C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6F8B9EDCD4AE40C69511A6F8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				MSGFRM02E6F4789A1234501 /* Messages.framework in Frameworks */,
+				MSGUI02E6F4789A1234501 /* MessageUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		08899702F63847E38DB4BC5A /* PersonalRecords */ = {
+			isa = PBXGroup;
+			children = (
+				54318CE218074874B9E32EE2 /* PersonalRecordsView.swift */,
+				F1A2B3CA1E6F4789A1234574 /* FitnessTestLogSheet.swift */,
+				A8192A3A1E6F4789A123457B /* FitnessCalculatorPanel.swift */,
+				G0AL005M01E6F4789A1234505 /* GoalsEditorViews.swift */,
+				G0AL006M01E6F4789A1234506 /* GoalsPanel.swift */,
+				B92A3B4B1E6F4789A123457C /* FitnessLogPanel.swift */,
+				CA3B4C5C1E6F4789A123457D /* RecentRunsPanel.swift */,
+				EA5B6C7C1E6F4789A12345F1 /* EffortAnalysisPanel.swift */,
+				F70819291E6F4789A123457A /* RunAnalysisView.swift */,
+				C4D3A0031E6F4789A12345A1 /* RunPaceCharts.swift */,
+				E6F708181E6F4789A1234579 /* RunProgressChartView.swift */,
+				B3C4D5E51E6F4789A1234576 /* SlideUpPanel.swift */,
+				C4D5E6F61E6F4789A1234577 /* RunFormatters.swift */,
+				D5E6F7071E6F4789A1234578 /* KudosOverlay.swift */,
+				DB4C5D6D1E6F4789A123457E /* FriendsLeaderboardSection.swift */,
+			);
+			path = PersonalRecords;
+			sourceTree = "<group>";
+		};
+		32B9DD120CFD4E1F9FB82464 /* Cadence */ = {
+			isa = PBXGroup;
+			children = (
+				F3AD3212C01A45CEB9D49180 /* App */,
+				O1N2O3G401E6F4789A12345A8 /* Components */,
+				C0A12408C0FE49468755BF09 /* Features */,
+				F6A7B8C91E6F4789A123456C /* Intents */,
+				81D21DCF5445475A89E76422 /* Models */,
+				E1C5ADAE07E1468B8E78A614 /* Sources */,
+				856DDBD4751E4627A8B1C367 /* Services */,
+				B1C2D3G403E6F4789A12345BA /* Resources */,
+				6BA729D885F040EAB7BDCE3E /* Shared */,
+				680ACCB37C6C424889373580 /* Theme */,
+				6E7EF6C15BFE4094B9194899 /* Assets.xcassets */,
+				PRIVINF01E6F4789A1234501 /* PrivacyInfo.xcprivacy */,
+				37D6D0981E6D4038884044A2 /* Info.plist */,
+				7F3934B4CD664AD7AD0A59F8 /* Preview Content */,
+			);
+			path = Cadence;
+			sourceTree = "<group>";
+		};
+		458C46283067EE60002E69FC /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				F3AED86720004B6796332D13 /* LocalProfileRestorer.swift */,
+				73D145F103AF49D68FF6319A /* DigitalStopwatchClock.swift */,
+				MSGFRM01E6F4789A1234501 /* Messages.framework */,
+				MSGUI01E6F4789A1234501 /* MessageUI.framework */,
+				DDCD55D981764893AD3996BD /* DSEG7Classic-Bold.ttf */,
+				WPRIVINF01E6F4789A1234501 /* PrivacyInfo.xcprivacy */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		4B780C58F59D475F89128B2A /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				O1N2O3T402E6F4789A1234599 /* OnboardingAccountStep.swift */,
+				G0AL007M01E6F4789A1234507 /* GoalsStep.swift */,
+				67240836B26D4587A7957DE9 /* OnboardingFlowView.swift */,
+				A1B2C3D401SVCBRSTP00 /* ServiceBranchStep.swift */,
+				03E1B74A0EC94890B5A6BF1A /* ProfileStep.swift */,
+				4DB277BC31E1401985A5E012 /* RecruiterStep.swift */,
+				75B708AE6B8A4EF8BE7A693B /* UserTypeStep.swift */,
+				12386A0414EE4DBE9A11796F /* HealthConnectStep.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		52A0F60F7E8E410D8FFB52D3 /* News */ = {
+			isa = PBXGroup;
+			children = (
+				FDC96F39130D491E9BC96357 /* NewsView.swift */,
+			);
+			path = News;
+			sourceTree = "<group>";
+		};
+		680ACCB37C6C424889373580 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				A3180601E7D24BCFB941CBD8 /* CadenceTheme.swift */,
+				A1B2C3D401BRANCHTHM00 /* BranchTheme.swift */,
+				3CCE89DFE4448A086A6E6 /* CadenceLightSkin.swift */,
+				C4D3NCE00CADENCEBRND00 /* CadenceBrand.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		6BA729D885F040EAB7BDCE3E /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				713359E76D9A40248BA05B89 /* RunLiveActivityAttributes.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		7F3934B4CD664AD7AD0A59F8 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				227071E6716A4249AF5E688E /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		81D21DCF5445475A89E76422 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				515C354B894E4B18A7735E7F /* RunSession.swift */,
+				C1A20BCE8B484DD98A8A83B6 /* SavedWorkout.swift */,
+				C6B16F4EDCC3439E8E1D34E0 /* Enums.swift */,
+				A4DB6383A2F24886B1CF3F04 /* HeatFlagCondition.swift */,
+				BD8AFEDB6DA441A5A97DF0A3 /* RunConfiguration.swift */,
+				8B1140B86A77B4B6E31EAF84 /* WorkoutShare.swift */,
+				37E70873AB680AF23EA5DCB2 /* WorkoutBoard.swift */,
+				30B5B1F085504B5406E03240 /* Base64URL.swift */,
+				A4B7E394AFEE22B20607FCFE /* WorkoutResult.swift */,
+				26B73208581932B4E00B20E9 /* WorkoutSpec+Legacy.swift */,
+				0F8183FD945A36C3751BF4FF /* RunConfiguration+Health.swift */,
+				2F0933369D924D68BAA745A0 /* WorkoutSpec.swift */,
+				4C5393158CB24F1E956DDDB7 /* UserProfile.swift */,
+				A1B2C3D401SERVICEBR00 /* ServiceBranch.swift */,
+				C3D4E5F61E6F4789A1234569 /* MediaItem.swift */,
+				E2F3A4B41E6F4789A1234581 /* TrainingPlan.swift */,
+				F1A2B3C31E6F4789A1234571 /* FitnessTestLog.swift */,
+				G0AL001M01E6F4789A1234501 /* UserGoal.swift */,
+				O1N2O3T404E6F4789A12345A1 /* OrganizationModels.swift */,
+				MAPWLOC01E6F4789A1234501 /* MapWorldLocation.swift */,
+				MAPRRT01E6F4789A1234505 /* PlannedRoute.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		856DDBD4751E4627A8B1C367 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D53EE73708DB4F90AC66D20E /* OrganizationRepository.swift */,
+				CB727E4E645413E8D4EC2241 /* OrgWorkoutBoardService.swift */,
+				7707FE73B4FD49039483D046 /* CommunitySyncCoordinator.swift */,
+				C166DA381987483A8721E44F /* DeepLinkRouter.swift */,
+				2AA73EBD6FD942F8BF5A85DB /* PushRegistration.swift */,
+				N0T1NBX01E6F4789A12345F1 /* NotificationInboxStore.swift */,
+				DC084A836B1D4870ADDD6926 /* RunSummaryUploader.swift */,
+				CKBE01B01E6F4789A1234501 /* CommunityBackend.swift */,
+				CKBE01B02E6F4789A1234502 /* CloudKitCommunityBackend.swift */,
+				CKBE01B03E6F4789A1234503 /* CommunityPreferences.swift */,
+				CKSHR01B01E6F4789A1234501 /* CloudKitShareService.swift */,
+				ORGHSL00E6F4789A12345F05 /* OrgHeatSeal.swift */,
+				ORGHAS00E6F4789A12345F06 /* OrgHeatAlertService.swift */,
+				CKIDN01B01E6F4789A1234501 /* CommunityIdentity.swift */,
+				CKSHR01B02E6F4789A1234502 /* CloudKitShareSheet.swift */,
+				CKSHR01B03E6F4789A1234503 /* CadenceInviteCard.swift */,
+				LOCWIPE01E6F4789A1234501 /* LocalAccountWipe.swift */,
+				ORGEXPT01E6F4789A1234501 /* OrganizationExportService.swift */,
+				OFFLQUE00E6F4789A12345FB /* OfflineUploadQueue.swift */,
+				D2B6B1C87FF7428EABF6105D /* FriendsRepository.swift */,
+				CCCB41DB13384CA1B75D6596 /* OCONUSRouteObfuscator.swift */,
+				B1C2D3G401E6F4789A12345B8 /* API */,
+				B1C2D3G402E6F4789A12345B9 /* Auth */,
+				MAPWCTL01E6F4789A1234502 /* SharedMapWorldController.swift */,
+				D4E5F6071E6F4789A123456A /* MediaFeedService.swift */,
+				E5F607181E6F4789A123456B /* MediaLibraryStore.swift */,
+				A7B8C9CF1E6F4789A123456D /* NewsFeedStore.swift */,
+				B8C9D0E01E6F4789A123456E /* RSSFeedParser.swift */,
+				C9D0E1F11E6F4789A123456F /* ArticleContentFetcher.swift */,
+				D0E1F2021E6F4789A1234570 /* MARADMINFeedClient.swift */,
+				F1A2B3C61E6F4789A1234572 /* RunStatsCalculator.swift */,
+				C0BA0002A1B2C3D4E5F60002 /* CadenceBackupService.swift */,
+				62E17888E53B4B9728BBD25B /* BackupArchive.swift */,
+				C0BA0002A1B2C3D4E5F60004 /* StartupPermissions.swift */,
+				C0BA0002A1B2C3D4E5F60001 /* XLSXWorkbook.swift */,
+				EXRT1ON00E6F4789A12345F6 /* ExertionScoreCalculator.swift */,
+				EXRTCOPY00E6F4789A12345F6 /* ExertionCopy.swift */,
+				CMPSTRN00E6F4789A12345F7 /* CompoundingStrainEngine.swift */,
+				HEATILL00E6F4789A12345F8 /* HeatIllnessEducation.swift */,
+				EXCHKN00E6F4789A12345F04 /* ExertionCheckIn.swift */,
+				RECSIG00E6F4789A12345F05 /* RecoverySignals.swift */,
+				HZNMDL00E6F4789A12345F01 /* HeatHorizonModel.swift */,
+				EXPIPE00E6F4789A12345F02 /* ExertionPipeline.swift */,
+				EXHIST00E6F4789A12345F03 /* ExertionHistory.swift */,
+				ORGSTRN00E6F4789A12345F9 /* OrganizationStrainAnalytics.swift */,
+				F1A2B3C81E6F4789A1234573 /* PFTCFTScoring.swift */,
+				G0AL002M01E6F4789A1234502 /* ServiceFitnessTestCatalog.swift */,
+				G0AL003M01E6F4789A1234503 /* GoalForecastService.swift */,
+				G0AL004M01E6F4789A1234504 /* GoalProgressService.swift */,
+				A2B3C4D41E6F4789A1234575 /* RunRouteAnalyzer.swift */,
+				A2B3C4D41E6F4789A1234590 /* AutoPauseGuard.swift */,
+				4271827A5F5EE764CFFC117F /* BranchFitnessScoring.swift */,
+				9F7BBA4468B25887F9F65FDB /* SpecialtyFitnessTests.swift */,
+				C4D3A0011E6F4789A12345A1 /* RunAnalysisModel.swift */,
+				24F6703C0AC64302BFD9C080 /* MusicFadeController.swift */,
+				0B2DC398132C415FB4CE69A9 /* StravaService.swift */,
+				AMUSIC00E6F4789A12345FB /* AppleMusicPlayerService.swift */,
+				FE57918125434B6FAC61A54C /* PaceCoach.swift */,
+				C0ACHSPK01E6F4789A12345F0 /* CoachSpeechEngine.swift */,
+				M0T10N010E6F4789A12345F1 /* MotionActivityService.swift */,
+				HKWK0UT01E6F4789A12345F2 /* HealthKitWorkoutService.swift */,
+				B2C3D4E51E6F4789A1234568 /* RunActionCoordinator.swift */,
+				B2C3D4DE1E6F4789A1234595 /* WorkoutStartCoordinator.swift */,
+				EDE41616800749C997248C75 /* RunLiveActivityManager.swift */,
+				F8A9B0C01E6F4789A1234590 /* EmergencyDialer.swift */,
+				A1B2C3D71E6F4789A1234591 /* NotificationPreferences.swift */,
+				W1DG3TSN01E6F4789A12345A1 /* WidgetSnapshotStore.swift */,
+				W1DG3CAT01E6F4789A12345A4 /* WidgetNewsCatalog.swift */,
+				A1B2C3D91E6F4789A1234592 /* NotificationService.swift */,
+				C4D3HAPT01E6F4789A12345H1 /* CadenceHaptics.swift */,
+				W1DG3PUB01E6F4789A12345A2 /* WidgetSnapshotPublisher.swift */,
+				A1B2C3DB1E6F4789A1234593 /* CheckInEvaluator.swift */,
+				A19C458061E948B38732F239 /* RunTracker.swift */,
+				E89F049B1E561331B16AC4C2 /* WorkoutExecutor.swift */,
+				00CA836C3AB66D6B6B7CFB9A /* WorkoutSetRunners.swift */,
+				8C01EE9AD6FBF6D1FAAC66C3 /* WorkoutVoiceCues.swift */,
+				99542676CB51A310544C13A6 /* WorkoutBuilder */,
+				B7A1C2D3E4F5061728394A5B /* RunTracker+LiveActivity.swift */,
+				02D820FB08DB4B7888AD1BDF /* RunSettings.swift */,
+				A15F5E66FD0E4205A6B22482 /* TickerDataService.swift */,
+				E1F2A3B31E6F4789A1234580 /* DemoRunSeeder.swift */,
+				D3M0S33D00E6F4789A12345F5 /* DemoModeSeeder.swift */,
+				E3F4A5B51E6F4789A1234582 /* TrainingPlanCalendarExporter.swift */,
+				E4F5A6B61E6F4789A1234583 /* AppImageStore.swift */,
+				E6F7A8C81E6F4789A1234586 /* ServiceQuotesProvider.swift */,
+				E6F7A8CA1E6F4789A1234586 /* ServiceQuotesLibrary.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				88B5C19D8E294F8B84DA4671 /* Cadence.xcconfig */,
+				32B9DD120CFD4E1F9FB82464 /* Cadence */,
+				B92119E8C94E4D6A8D4134A1 /* CadenceLiveActivity */,
+				A10000000000000000000002 /* Products */,
+				458C46283067EE60002E69FC /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BF0DD7FFAD1C4BA39CD69BE5 /* Cadence.app */,
+				9A84B0E331F84B30AC453D9C /* CadenceLiveActivityExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A339C46EFAF249A188824724 /* LandingPage */ = {
+			isa = PBXGroup;
+			children = (
+				B09E1AD817574EBB8722DAF0 /* BeginButtonView.swift */,
+				53ACA0CDC3E8494CAD997870 /* ConfigureRunMenuView.swift */,
+				A78BB114DC5B9AD15BA754AC /* SharedWorkoutImportSheet.swift */,
+				988ED58C9A8B1FAD8CC73428 /* UnitWorkoutViews.swift */,
+				EC43520ED5AFBCA80B9C7F46 /* WorkoutBuilderView.swift */,
+				4713E8FB87D1494B65E6FBE3 /* WorkoutBuilderInputs.swift */,
+				173A4B190F992267FBE50A98 /* HIITFormatSection.swift */,
+				9228246AB0AE45BAA898857E /* DownloadsLibraryView.swift */,
+				D45D27C7D01345CB860B8449 /* LandingPageView.swift */,
+				E164427D0EB9446186B26503 /* NewsTickerView.swift */,
+				6EC8AB1CE87B4DB5885FE688 /* ProfileIconButton.swift */,
+				955C730624764DB4AFA0D46D /* ProfileSheetView.swift */,
+				PRIVDIS02E6F4789A1234502 /* PrivacyDisclosureView.swift */,
+				FRNDSHEET02E6F4789A123402 /* FriendsSheetView.swift */,
+				F519C8046F8864929B9C8 /* ServiceBranchPickerView.swift */,
+				AD1515085ABE1B23CF5A1 /* DefaultSkinServiceSheet.swift */,
+				A1B2C3DD1E6F4789A1234594 /* NotificationPreferencesSection.swift */,
+				N0T1NBX03E6F4789A12345F2 /* NotificationInboxView.swift */,
+				78E6B8F381D84844BDD89838 /* RunModePicker.swift */,
+				8F4A645FD4084072872D0FB9 /* RunPlannerSection.swift */,
+				B2C3D4E01E6F4789A1234596 /* WorkoutMediaWidget.swift */,
+				12EA311D11F3476386EEC246 /* AppleMusicWidget.swift */,
+				AMUSIC02E6F4789A12345FB /* AppleMusicBrowserView.swift */,
+				C4D5E6131E6F4789A1234598 /* WorkoutMediaPickerMenus.swift */,
+				C4D5E6151E6F4789A1234599 /* LandingPageLayout.swift */,
+				270DAE244EAC43BEA797FC71 /* RunSettingsSheet.swift */,
+				5761E672FEBC453FA2FFBAF7 /* SettingsIconButton.swift */,
+			);
+			path = LandingPage;
+			sourceTree = "<group>";
+		};
+		AA65A38C32E34AB9827F2D6F /* FragmentAnnouncer */ = {
+			isa = PBXGroup;
+			children = (
+				E62A8321DDBB4CB1966BEF62 /* AnnouncementBuilder.swift */,
+				4F4662EB708E4F03BB9939F3 /* FragmentAnnouncer.swift */,
+			);
+			path = FragmentAnnouncer;
+			sourceTree = "<group>";
+		};
+		99542676CB51A310544C13A6 /* WorkoutBuilder */ = {
+			isa = PBXGroup;
+			children = (
+				B2322458EBE206A23B71FE96 /* ExerciseCatalog.swift */,
+				7E00A1706EECE6C39AA8DD2D /* WorkoutRequest.swift */,
+				889BABC270D3D602460D114F /* WorkoutGenerator.swift */,
+				ED680330B6AB5086725C3147 /* CalisthenicsWorkoutBuilder.swift */,
+				EE2D16CAECCC87A40D0E9990 /* RunWorkoutBuilder.swift */,
+				BC23C8C120123889E88F23DB /* WorkoutTimeEstimate.swift */,
+				C2C1533C84459967CABE28D7 /* WorkoutTweaks.swift */,
+			);
+			path = WorkoutBuilder;
+			sourceTree = "<group>";
+		};
+		B1C2D3G401E6F4789A12345B8 /* API */ = {
+			isa = PBXGroup;
+			children = (
+				B1C2D3E401E6F4789A12345B0 /* APIConfiguration.swift */,
+				B1C2D3E402E6F4789A12345B1 /* CadenceAPIClient.swift */,
+			);
+			path = API;
+			sourceTree = "<group>";
+		};
+		B1C2D3G402E6F4789A12345B9 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				B1C2D3E403E6F4789A12345B2 /* AuthSessionManager.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		B1C2D3G403E6F4789A12345BA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				41A13BC8BC1D4E8D98848DBA /* AudioFragments */,
+				B1C2D3E404E6F4789A12345B3 /* CommunityConfig.plist */,
+				OBRZC20R01E6F4789A12345F4 /* Obrazec-2.0.otf */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B92119E8C94E4D6A8D4134A1 /* CadenceLiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				A004DAFF381848D9A4EDFE47 /* RunLiveActivityWidget.swift */,
+				A5A3BCCD24474F7FB4942301 /* CadenceLiveActivityBundle.swift */,
+				7B0120D065C54B14B3A76620 /* LiveActivityIntents.swift */,
+				837486B3E6324B7C9321B12E /* DSEG7Classic-Bold.ttf */,
+				D6BD9D1CF72347D2A0BD5E41 /* RunLiveActivityAttributes.swift */,
+				EC7D8E9E1E6F4789A12345F3 /* Assets.xcassets */,
+				E89C2D2242EB4DCD98ED77AD /* Info.plist */,
+				W1DG3HOM01E6F4789A12345A7 /* CadenceHomeWidget.swift */,
+				W1DG3VEW01E6F4789A12345A8 /* CadenceHomeWidgetViews.swift */,
+				W1DG3NWS01E6F4789A12345B1 /* CadenceHomeWidgetNewsViews.swift */,
+				W1DG3RUN01E6F4789A12345B2 /* CadenceHomeWidgetRunViews.swift */,
+				W1DG3UNT01E6F4789A12345B3 /* CadenceHomeWidgetUnitViews.swift */,
+				W1DG3FET01E6F4789A12345A9 /* WidgetNewsFetcher.swift */,
+			);
+			path = CadenceLiveActivity;
+			sourceTree = "<group>";
+		};
+		C0A12408C0FE49468755BF09 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				FB9377802EDC4417A45794AD /* PasswordRequirementsChecklist.swift */,
+				917C7ED155C045BD86968064 /* SignInGateView.swift */,
+				08899702F63847E38DB4BC5A /* PersonalRecords */,
+				52A0F60F7E8E410D8FFB52D3 /* News */,
+				A339C46EFAF249A188824724 /* LandingPage */,
+				E6F7A8B91E6F4789A1234585 /* Launch */,
+				O1N2O3G402E6F4789A12345A9 /* Organization */,
+				F91EEAF1F1644173964BC18F /* Run */,
+				4B780C58F59D475F89128B2A /* Onboarding */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		E1C5ADAE07E1468B8E78A614 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				AA65A38C32E34AB9827F2D6F /* FragmentAnnouncer */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		E6F7A8B91E6F4789A1234585 /* Launch */ = {
+			isa = PBXGroup;
+			children = (
+				E5F6A7B71E6F4789A1234584 /* LaunchScreenView.swift */,
+				E7F8A9CF1E6F4789A1234587 /* DeviceStatusBarView.swift */,
+			);
+			path = Launch;
+			sourceTree = "<group>";
+		};
+		F3AD3212C01A45CEB9D49180 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				81B50515FC9A4FCA933D6836 /* RootPagerView.swift */,
+				410113E42BB844E8B5A2F84C /* CadenceApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		F6A7B8C91E6F4789A123456C /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D41E6F4789A1234567 /* RunAppIntents.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		F91EEAF1F1644173964BC18F /* Run */ = {
+			isa = PBXGroup;
+			children = (
+				07D8268FA9A34716AE1BD5DE /* ActiveRunView.swift */,
+				0F042DAC5D6B9109444F3A3A /* WorkoutStepPanel.swift */,
+				7312CD9722E74EE597002C0F /* EffortRatingSheet.swift */,
+				266CD6F1D231469EB48016E2 /* LapButtonView.swift */,
+				BF88AA7F5CBB4DEEA913E62E /* RunSummaryView.swift */,
+				MAPRRT03E6F4789A1234506 /* RoutePlannerView.swift */,
+			);
+			path = Run;
+			sourceTree = "<group>";
+		};
+		O1N2O3G401E6F4789A12345A8 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				O1N2O3T403E6F4789A12345A0 /* ProfileAvatarView.swift */,
+				F444E5A8FC8C7445BAF53 /* StrainFlameBadge.swift */,
+				MAPWBGV01E6F4789A1234503 /* SharedMapBackgroundView.swift */,
+				MAPRTE01E6F4789A1234504 /* CadenceRouteMap.swift */,
+				C0BA0002A1B2C3D4E5F60003 /* KeyboardDismissal.swift */,
+				EXRTINFO00E6F4789A1234509 /* ExertionInfoSheet.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		O1N2O3G402E6F4789A12345A9 /* Organization */ = {
+			isa = PBXGroup;
+			children = (
+				O1N2O3T405E6F4789A12345A2 /* OrganizationView.swift */,
+				F7B96E6E07DA74929A3B6 /* OrganizationRosterSheet.swift */,
+				ORGSTRV00E6F4789A12345FA /* OrganizationStrainViews.swift */,
+				C4D3NCE00CREATEORG000 /* CreateOrganizationSheet.swift */,
+			);
+			path = Organization;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A019E0FC2CE3401388C1D437 /* CadenceLiveActivityExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3061D73F5F9F42A690D94908 /* Build configuration list for PBXNativeTarget "CadenceLiveActivityExtension" */;
+			buildPhases = (
+				75125A7D51524013B003A785 /* Sources */,
+				1589504F95CA45A59CA09B6C /* Frameworks */,
+				F12AFFDDB5DB4DFDBA5EFB20 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CadenceLiveActivityExtension;
+			productName = CadenceLiveActivityExtension;
+			productReference = 9A84B0E331F84B30AC453D9C /* CadenceLiveActivityExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E8226EB78AC94C4CBC9F0C61 /* Cadence */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C4B36382266442AE9646AFDF /* Build configuration list for PBXNativeTarget "Cadence" */;
+			buildPhases = (
+				5FEF843C142B4191854FC8E5 /* Sources */,
+				6F8B9EDCD4AE40C69511A6F8 /* Frameworks */,
+				92B4502AB35E41049770AD12 /* Resources */,
+				E8E25DFDD1D34DEF8F92E64A /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EF7C521856EF45C086AE04DC /* PBXTargetDependency */,
+			);
+			name = Cadence;
+			productName = Cadence;
+			productReference = BF0DD7FFAD1C4BA39CD69BE5 /* Cadence.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		38485AFB65E247D8A11381BB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					A019E0FC2CE3401388C1D437 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					E8226EB78AC94C4CBC9F0C61 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A6CB5F93F6B148EE8F8D8613 /* Build configuration list for PBXProject "Cadence" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10000000000000000000001;
+			productRefGroup = A10000000000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E8226EB78AC94C4CBC9F0C61 /* Cadence */,
+				A019E0FC2CE3401388C1D437 /* CadenceLiveActivityExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		92B4502AB35E41049770AD12 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E61CF17BFB954A44B720C034 /* DSEG7Classic-Bold.ttf in Resources */,
+				OBRZC20B01E6F4789A12345F4 /* Obrazec-2.0.otf in Resources */,
+				E2F30A21F4D6442DB27E9F89 /* AudioFragments in Resources */,
+				194CB2F728C346FFA8BF06E2 /* Assets.xcassets in Resources */,
+				066818ACB299442185C16216 /* Preview Assets.xcassets in Resources */,
+				B1C2D3E414E6F4789A12345B7 /* CommunityConfig.plist in Resources */,
+				PRIVINF02E6F4789A1234501 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F12AFFDDB5DB4DFDBA5EFB20 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DAC8F8CD9CD144719CAA8CB4 /* DSEG7Classic-Bold.ttf in Resources */,
+				EC7D8E9F1E6F4789A12345F3 /* Assets.xcassets in Resources */,
+				WPRIVINF02E6F4789A1234501 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5FEF843C142B4191854FC8E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8E3A2B62B2F49ABA428F186 /* PasswordRequirementsChecklist.swift in Sources */,
+				F8AA274B8B524E329C4BCDA4 /* LocalProfileRestorer.swift in Sources */,
+				D33977D8CA244AF7A8C0FD17 /* DigitalStopwatchClock.swift in Sources */,
+				74EF33F691944E409231BE60 /* SignInGateView.swift in Sources */,
+				27971CFC856B42308CF5E9E9 /* OrganizationRepository.swift in Sources */,
+				C304121D249C44BE21D5E34B /* OrgWorkoutBoardService.swift in Sources */,
+				A5996483FE194D78B108B235 /* CommunitySyncCoordinator.swift in Sources */,
+				22F6D3BA67694B55BAC0044F /* DeepLinkRouter.swift in Sources */,
+				0677A5C25C804C73AD77268F /* PushRegistration.swift in Sources */,
+				N0T1NBX02E6F4789A12345F1 /* NotificationInboxStore.swift in Sources */,
+				N0T1NBX04E6F4789A12345F2 /* NotificationInboxView.swift in Sources */,
+				11F17729DA304999AF9AFE2F /* RunSummaryUploader.swift in Sources */,
+				CKBE01A01E6F4789A1234501 /* CommunityBackend.swift in Sources */,
+				CKBE01A02E6F4789A1234502 /* CloudKitCommunityBackend.swift in Sources */,
+				CKBE01A03E6F4789A1234503 /* CommunityPreferences.swift in Sources */,
+				CKSHR01A01E6F4789A1234501 /* CloudKitShareService.swift in Sources */,
+				ORGHSL01E6F4789A12345F05 /* OrgHeatSeal.swift in Sources */,
+				ORGHAS01E6F4789A12345F06 /* OrgHeatAlertService.swift in Sources */,
+				CKIDN01A01E6F4789A1234501 /* CommunityIdentity.swift in Sources */,
+				CKSHR01A02E6F4789A1234502 /* CloudKitShareSheet.swift in Sources */,
+				CKSHR01A03E6F4789A1234503 /* CadenceInviteCard.swift in Sources */,
+				LOCWIPE02E6F4789A1234501 /* LocalAccountWipe.swift in Sources */,
+				ORGEXPT02E6F4789A1234501 /* OrganizationExportService.swift in Sources */,
+				OFFLQUE01E6F4789A12345FB /* OfflineUploadQueue.swift in Sources */,
+				49D88C4DAD0741388A882C31 /* FriendsRepository.swift in Sources */,
+				BDF663644EDA4AC5A4E4C7DC /* OCONUSRouteObfuscator.swift in Sources */,
+				2AF68DD1DCCD44FA989C3E17 /* RootPagerView.swift in Sources */,
+				CA978B556B1B4C43A3B5FFBB /* CadenceApp.swift in Sources */,
+				4E37578CFC0C4C1486E82E21 /* PersonalRecordsView.swift in Sources */,
+				9D64DE4BE5A24479AA71B3FE /* NewsView.swift in Sources */,
+				92A9D516F4DF47518AF77ADD /* BeginButtonView.swift in Sources */,
+				D4E22B5263114B8EAB548D3C /* DownloadsLibraryView.swift in Sources */,
+				B67ABC1FCEBE4F3D9C0517AC /* LandingPageView.swift in Sources */,
+				635BBAF0D85D4A768A69A57A /* RunModePicker.swift in Sources */,
+				942607ACD1C048FDAAAE3D8D /* RunPlannerSection.swift in Sources */,
+				63FF5762A82D4676A9A74E73 /* RunSettingsSheet.swift in Sources */,
+				69C9B4C64770414CB835FDA1 /* OnboardingFlowView.swift in Sources */,
+				B09AA4E9375D426EAB09EB10 /* ProfileStep.swift in Sources */,
+				B60A488F08134ED19DDAC236 /* RecruiterStep.swift in Sources */,
+				002A924E0BCC40D0BA102945 /* UserTypeStep.swift in Sources */,
+				F00C307B38654A91866B022F /* HealthConnectStep.swift in Sources */,
+				18A67168CDFB4454A6BC90D3 /* Enums.swift in Sources */,
+				1EAB69EBA4C14D6AB200A889 /* RunConfiguration.swift in Sources */,
+				0B243D7D15135F8A5D260AF5 /* WorkoutShare.swift in Sources */,
+				2D43F43F4793AAD21DD5540F /* WorkoutBoard.swift in Sources */,
+				55E8D43B909515847E5547E4 /* Base64URL.swift in Sources */,
+				60CB161E99A204E55C563A08 /* WorkoutResult.swift in Sources */,
+				B9ECA92990DDAA6F1864C9E4 /* WorkoutSpec+Legacy.swift in Sources */,
+				068C3FF0011B38CEDDE1ED68 /* RunConfiguration+Health.swift in Sources */,
+				5E0C0C3F54F0492E45D813CF /* WorkoutSpec.swift in Sources */,
+				C7507A0F4E15450E89216851 /* UserProfile.swift in Sources */,
+				3184EC11765C4F69A649F490 /* CadenceTheme.swift in Sources */,
+				EC1B46C56C2549C083BE10A0 /* RunSettings.swift in Sources */,
+				MAPWLOC02E6F4789A1234501 /* MapWorldLocation.swift in Sources */,
+				MAPWCTL02E6F4789A1234502 /* SharedMapWorldController.swift in Sources */,
+				MAPWBGV02E6F4789A1234503 /* SharedMapBackgroundView.swift in Sources */,
+				MAPRTE02E6F4789A1234504 /* CadenceRouteMap.swift in Sources */,
+				C0BA0001A1B2C3D4E5F60003 /* KeyboardDismissal.swift in Sources */,
+				MAPRRT02E6F4789A1234505 /* PlannedRoute.swift in Sources */,
+				MAPRRT04E6F4789A1234506 /* RoutePlannerView.swift in Sources */,
+				BE4E4CEC57624FB99BB0344C /* ConfigureRunMenuView.swift in Sources */,
+				6D9DE917BBDE453ED480D746 /* SharedWorkoutImportSheet.swift in Sources */,
+				ED0B96BEFBBAFA473731293B /* UnitWorkoutViews.swift in Sources */,
+				B884FA90ECC7D33BA4E04A5D /* HIITFormatSection.swift in Sources */,
+				D52B50DB6B6A44458B545529 /* HeatFlagCondition.swift in Sources */,
+				F465362C826D4E6A9A4F4F18 /* TickerDataService.swift in Sources */,
+				E684A37CE863417394FCCF2F /* NewsTickerView.swift in Sources */,
+				C47195B927AD4845A6F68D2F /* SettingsIconButton.swift in Sources */,
+				808BF6BBDE1244D2AE9FB60B /* ProfileIconButton.swift in Sources */,
+				2265B9486DFF4A12A0C84CC9 /* ProfileSheetView.swift in Sources */,
+				PRIVDIS01E6F4789A1234501 /* PrivacyDisclosureView.swift in Sources */,
+				FRNDSHEET01E6F4789A123401 /* FriendsSheetView.swift in Sources */,
+				A1B2C3DE1E6F4789A1234594 /* NotificationPreferencesSection.swift in Sources */,
+				A1B2C3D81E6F4789A1234591 /* NotificationPreferences.swift in Sources */,
+				A1B2C3DA1E6F4789A1234592 /* NotificationService.swift in Sources */,
+				A1B2C3DC1E6F4789A1234593 /* CheckInEvaluator.swift in Sources */,
+				B9CE97C04882473BBFB2C595 /* MusicFadeController.swift in Sources */,
+				D36A988D2C2A40F48A6968DC /* StravaService.swift in Sources */,
+				AMUSIC01E6F4789A12345FB /* AppleMusicPlayerService.swift in Sources */,
+				AMUSIC03E6F4789A12345FB /* AppleMusicBrowserView.swift in Sources */,
+				A89499568B6545F5B4A8A2F7 /* RunSession.swift in Sources */,
+				9B458755A9024210BA17D642 /* SavedWorkout.swift in Sources */,
+				6ED7605DD07049599FB2968D /* RunTracker.swift in Sources */,
+				5326439D49E518557CD5A497 /* WorkoutExecutor.swift in Sources */,
+				DB6732FA64D3CBA39F134F6B /* WorkoutSetRunners.swift in Sources */,
+				2338541BA1843430AA3E1298 /* WorkoutVoiceCues.swift in Sources */,
+				20B3D418E527A5FA0C3D21C1 /* ExerciseCatalog.swift in Sources */,
+				FC614CFFC9754A00A6C5FDB4 /* WorkoutRequest.swift in Sources */,
+				B694EBF283E22D0502909832 /* WorkoutGenerator.swift in Sources */,
+				09305D7AE2BD75C360E21B4C /* CalisthenicsWorkoutBuilder.swift in Sources */,
+				97DC3CB69C0E20D9B47B2450 /* RunWorkoutBuilder.swift in Sources */,
+				E2F3F52FC4056CD0DFE39521 /* WorkoutTimeEstimate.swift in Sources */,
+				2EC9388E2EC30889738345A0 /* WorkoutTweaks.swift in Sources */,
+				A794014AB02265D68A798708 /* WorkoutBuilderView.swift in Sources */,
+				EB2D8B10B3618DFFFA710601 /* WorkoutBuilderInputs.swift in Sources */,
+				C8B2D3E4F5061728394A5B6C /* RunTracker+LiveActivity.swift in Sources */,
+				6E5087DF056549588B2773B2 /* PaceCoach.swift in Sources */,
+				C0ACHSPK02E6F4789A12345F0 /* CoachSpeechEngine.swift in Sources */,
+				M0T10N020E6F4789A12345F1 /* MotionActivityService.swift in Sources */,
+				HKWK0UT02E6F4789A12345F2 /* HealthKitWorkoutService.swift in Sources */,
+				682C2CE47F7343A1BF4A6D38 /* AnnouncementBuilder.swift in Sources */,
+				7BF2282389D942B498F71D16 /* FragmentAnnouncer.swift in Sources */,
+				CFFD8136DB494CB7BF739D76 /* RunLiveActivityManager.swift in Sources */,
+				F8A9B0C11E6F4789A1234590 /* EmergencyDialer.swift in Sources */,
+				EF7F3349FBBC453C8E9B9E55 /* RunLiveActivityAttributes.swift in Sources */,
+				EBA1B71AB9AD41F185049D4E /* ActiveRunView.swift in Sources */,
+				C754C227588AA1BE36CE9FEA /* WorkoutStepPanel.swift in Sources */,
+				4A089E5873964424BE57E58E /* EffortRatingSheet.swift in Sources */,
+				D3F74F15EF834B1B925988B3 /* LapButtonView.swift in Sources */,
+				5B8E7EAF2C7E42C485D56F1C /* RunSummaryView.swift in Sources */,
+				A1B2C3D51E6F4789A1234567 /* RunAppIntents.swift in Sources */,
+				B2C3D4E61E6F4789A1234568 /* RunActionCoordinator.swift in Sources */,
+				B2C3D4DF1E6F4789A1234595 /* WorkoutStartCoordinator.swift in Sources */,
+				B2C3D4E11E6F4789A1234596 /* WorkoutMediaWidget.swift in Sources */,
+				2C87D6A2BBA3460DB38593E3 /* AppleMusicWidget.swift in Sources */,
+				C4D5E6141E6F4789A1234598 /* WorkoutMediaPickerMenus.swift in Sources */,
+				C4D5E6161E6F4789A1234599 /* LandingPageLayout.swift in Sources */,
+				C3D4E5F71E6F4789A1234569 /* MediaItem.swift in Sources */,
+				D4E5F6181E6F4789A123456A /* MediaFeedService.swift in Sources */,
+				E5F618291E6F4789A123456B /* MediaLibraryStore.swift in Sources */,
+				A7B8C9D01E6F4789A123456D /* NewsFeedStore.swift in Sources */,
+				B8C9D0E11E6F4789A123456E /* RSSFeedParser.swift in Sources */,
+				C9D0E1F21E6F4789A123456F /* ArticleContentFetcher.swift in Sources */,
+				D0E1F2031E6F4789A1234570 /* MARADMINFeedClient.swift in Sources */,
+				F1A2B3C41E6F4789A1234571 /* FitnessTestLog.swift in Sources */,
+				G0AL001B01E6F4789A1234501 /* UserGoal.swift in Sources */,
+				G0AL002B01E6F4789A1234502 /* ServiceFitnessTestCatalog.swift in Sources */,
+				G0AL003B01E6F4789A1234503 /* GoalForecastService.swift in Sources */,
+				G0AL004B01E6F4789A1234504 /* GoalProgressService.swift in Sources */,
+				G0AL005B01E6F4789A1234505 /* GoalsEditorViews.swift in Sources */,
+				G0AL006B01E6F4789A1234506 /* GoalsPanel.swift in Sources */,
+				G0AL007B01E6F4789A1234507 /* GoalsStep.swift in Sources */,
+				F1A2B3C51E6F4789A1234572 /* RunStatsCalculator.swift in Sources */,
+				C0BA0001A1B2C3D4E5F60002 /* CadenceBackupService.swift in Sources */,
+				4873E2F6A51ACBB4EFC19676 /* BackupArchive.swift in Sources */,
+				C0BA0001A1B2C3D4E5F60004 /* StartupPermissions.swift in Sources */,
+				C0BA0001A1B2C3D4E5F60001 /* XLSXWorkbook.swift in Sources */,
+				EXRT1ON01E6F4789A12345F6 /* ExertionScoreCalculator.swift in Sources */,
+				EXRTCOPY01E6F4789A12345F6 /* ExertionCopy.swift in Sources */,
+				EXRTINFO01E6F4789A1234509 /* ExertionInfoSheet.swift in Sources */,
+				CMPSTRN01E6F4789A12345F7 /* CompoundingStrainEngine.swift in Sources */,
+				HEATILL01E6F4789A12345F8 /* HeatIllnessEducation.swift in Sources */,
+				EXCHKN01E6F4789A12345F04 /* ExertionCheckIn.swift in Sources */,
+				RECSIG01E6F4789A12345F05 /* RecoverySignals.swift in Sources */,
+				HZNMDL01E6F4789A12345F01 /* HeatHorizonModel.swift in Sources */,
+				EXPIPE01E6F4789A12345F02 /* ExertionPipeline.swift in Sources */,
+				EXHIST01E6F4789A12345F03 /* ExertionHistory.swift in Sources */,
+				ORGSTRN01E6F4789A12345F9 /* OrganizationStrainAnalytics.swift in Sources */,
+				ORGSTRV01E6F4789A12345FA /* OrganizationStrainViews.swift in Sources */,
+				A1B2C3D401SVCBRSTP01 /* ServiceBranchStep.swift in Sources */,
+				A1B2C3D401BRANCHTHM01 /* BranchTheme.swift in Sources */,
+				4AC6BCEEED9CE8F8F5CF7 /* CadenceLightSkin.swift in Sources */,
+				A1B2C3D401SERVICEBR01 /* ServiceBranch.swift in Sources */,
+				F1A2B3C71E6F4789A1234573 /* PFTCFTScoring.swift in Sources */,
+				F1A2B3C91E6F4789A1234574 /* FitnessTestLogSheet.swift in Sources */,
+				A2B3C4D51E6F4789A1234575 /* RunRouteAnalyzer.swift in Sources */,
+				A2B3C4D51E6F4789A1234590 /* AutoPauseGuard.swift in Sources */,
+				A6736D6409392FEC86E1AB30 /* BranchFitnessScoring.swift in Sources */,
+				C107D3F3E6DCB3A63BE11032 /* SpecialtyFitnessTests.swift in Sources */,
+				C4D3A0021E6F4789A12345A1 /* RunAnalysisModel.swift in Sources */,
+				B3C4D5E61E6F4789A1234576 /* SlideUpPanel.swift in Sources */,
+				C4D5E6F71E6F4789A1234577 /* RunFormatters.swift in Sources */,
+				D5E6F7081E6F4789A1234578 /* KudosOverlay.swift in Sources */,
+				E6F708191E6F4789A1234579 /* RunProgressChartView.swift in Sources */,
+				F708192A1E6F4789A123457A /* RunAnalysisView.swift in Sources */,
+				C4D3A0041E6F4789A12345A1 /* RunPaceCharts.swift in Sources */,
+				A8192A3B1E6F4789A123457B /* FitnessCalculatorPanel.swift in Sources */,
+				B92A3B4C1E6F4789A123457C /* FitnessLogPanel.swift in Sources */,
+				CA3B4C5D1E6F4789A123457D /* RecentRunsPanel.swift in Sources */,
+				EA5B6C7D1E6F4789A12345F1 /* EffortAnalysisPanel.swift in Sources */,
+				DB4C5D6E1E6F4789A123457E /* FriendsLeaderboardSection.swift in Sources */,
+				E1F2A3B41E6F4789A1234580 /* DemoRunSeeder.swift in Sources */,
+				D3M0S33D01E6F4789A12345F5 /* DemoModeSeeder.swift in Sources */,
+				E2F3A4B51E6F4789A1234581 /* TrainingPlan.swift in Sources */,
+				E3F4A5B61E6F4789A1234582 /* TrainingPlanCalendarExporter.swift in Sources */,
+				E4F5A6B71E6F4789A1234583 /* AppImageStore.swift in Sources */,
+				E5F6A7B81E6F4789A1234584 /* LaunchScreenView.swift in Sources */,
+				E6F7A8C91E6F4789A1234586 /* ServiceQuotesProvider.swift in Sources */,
+				E6F7A8CB1E6F4789A1234586 /* ServiceQuotesLibrary.swift in Sources */,
+				E7F8A9D01E6F4789A1234587 /* DeviceStatusBarView.swift in Sources */,
+				O1N2O3B402E6F4789A12345A4 /* OnboardingAccountStep.swift in Sources */,
+				O1N2O3B403E6F4789A12345A5 /* ProfileAvatarView.swift in Sources */,
+				BE64288774E754E39AA50 /* ServiceBranchPickerView.swift in Sources */,
+				4482C9FB9A626ED47CD42 /* DefaultSkinServiceSheet.swift in Sources */,
+				BA52F76782D0440F2BD44 /* OrganizationRosterSheet.swift in Sources */,
+				B7AC83947B6CA431D94F0 /* StrainFlameBadge.swift in Sources */,
+				O1N2O3B404E6F4789A12345A6 /* OrganizationModels.swift in Sources */,
+				O1N2O3B405E6F4789A12345A7 /* OrganizationView.swift in Sources */,
+				C4D3NCE01CADENCEBRND01 /* CadenceBrand.swift in Sources */,
+				C4D3NCE01CREATEORG001 /* CreateOrganizationSheet.swift in Sources */,
+				B1C2D3E411E6F4789A12345B4 /* APIConfiguration.swift in Sources */,
+				B1C2D3E412E6F4789A12345B5 /* CadenceAPIClient.swift in Sources */,
+				B1C2D3E413E6F4789A12345B6 /* AuthSessionManager.swift in Sources */,
+				W1DG3TSN02E6F4789A12345A1 /* WidgetSnapshotStore.swift in Sources */,
+				W1DG3PUB02E6F4789A12345A2 /* WidgetSnapshotPublisher.swift in Sources */,
+				C4D3HAPT02E6F4789A12345H1 /* CadenceHaptics.swift in Sources */,
+				W1DG3CAT02E6F4789A12345A4 /* WidgetNewsCatalog.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		75125A7D51524013B003A785 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BFFFE1B897C84E04B3371D5D /* LiveActivityIntents.swift in Sources */,
+				E0B5ADB47E88423F81827A38 /* RunLiveActivityWidget.swift in Sources */,
+				8C0E546354A7497BBB1E10AC /* CadenceLiveActivityBundle.swift in Sources */,
+				4D482223CBF74DA59A2B1DF1 /* RunLiveActivityAttributes.swift in Sources */,
+				W1DG3TSN03E6F4789A12345A1 /* WidgetSnapshotStore.swift in Sources */,
+				W1DG3CAT03E6F4789A12345A4 /* WidgetNewsCatalog.swift in Sources */,
+				W1DG3RSS03E6F4789A12345A5 /* RSSFeedParser.swift in Sources */,
+				W1DG3MAR03E6F4789A12345A6 /* MARADMINFeedClient.swift in Sources */,
+				W1DG3HOM02E6F4789A12345A7 /* CadenceHomeWidget.swift in Sources */,
+				W1DG3VEW02E6F4789A12345A8 /* CadenceHomeWidgetViews.swift in Sources */,
+				W1DG3NWS02E6F4789A12345B1 /* CadenceHomeWidgetNewsViews.swift in Sources */,
+				W1DG3RUN02E6F4789A12345B2 /* CadenceHomeWidgetRunViews.swift in Sources */,
+				W1DG3UNT02E6F4789A12345B3 /* CadenceHomeWidgetUnitViews.swift in Sources */,
+				W1DG3FET02E6F4789A12345A9 /* WidgetNewsFetcher.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EF7C521856EF45C086AE04DC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A019E0FC2CE3401388C1D437 /* CadenceLiveActivityExtension */;
+			targetProxy = 2A048F8044F94032A74476CC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		11D642D42F584314992ADD87 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 88B5C19D8E294F8B84DA4671 /* Cadence.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Cadence/Cadence.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = SXNBQXU5A6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Cadence/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Cadence;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSAppleMusicUsageDescription = "Cadence uses Apple Music so you can play, pause, skip, and pick playlists during workouts.";
+				INFOPLIST_KEY_NSCalendarsWriteOnlyAccessUsageDescription = "Cadence can add coached plan workouts to your calendar. Cadence does not read your other events.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Cadence reads heart rate, resting heart rate, heart rate variability, sleep, energy, body mass, VO2 max, and walking and running distance from Apple Health to coach workouts and rate exertion, and your height, birth date, and sex to fill in your profile.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Cadence can save completed runs as workouts in Apple Health.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Cadence uses continuous location in the background so your run keeps tracking when the screen is locked. Choose Always for the most reliable GPS on long runs.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Cadence needs your location during workouts to record distance and pace, including while the phone is locked.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Cadence uses motion activity to improve auto-pause and movement detection during workouts.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIBackgroundModes = "audio location remote-notification";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.semperrun.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		4D01004816434A88843C89DF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 88B5C19D8E294F8B84DA4671 /* Cadence.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Cadence/Cadence.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = SXNBQXU5A6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Cadence/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Cadence;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSAppleMusicUsageDescription = "Cadence uses Apple Music so you can play, pause, skip, and pick playlists during workouts.";
+				INFOPLIST_KEY_NSCalendarsWriteOnlyAccessUsageDescription = "Cadence can add coached plan workouts to your calendar. Cadence does not read your other events.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Cadence reads heart rate, resting heart rate, heart rate variability, sleep, energy, body mass, VO2 max, and walking and running distance from Apple Health to coach workouts and rate exertion, and your height, birth date, and sex to fill in your profile.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Cadence can save completed runs as workouts in Apple Health.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Cadence uses continuous location in the background so your run keeps tracking when the screen is locked. Choose Always for the most reliable GPS on long runs.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Cadence needs your location during workouts to record distance and pace, including while the phone is locked.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Cadence uses motion activity to improve auto-pause and movement detection during workouts.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIBackgroundModes = "audio location remote-notification";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.semperrun.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		57A45882985346468076F2CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = SXNBQXU5A6;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5CDC7A20478F4B548E62D126 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = CadenceLiveActivity/CadenceLiveActivity.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = SXNBQXU5A6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CadenceLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Cadence;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.semperrun.app.liveactivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		64D1818DCB2F490799E0859E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = SXNBQXU5A6;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6A47FD15F3AB45929B3490F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = CadenceLiveActivity/CadenceLiveActivity.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = SXNBQXU5A6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CadenceLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Cadence;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.semperrun.app.liveactivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D3LTA0001PROJDELTA /* Delta */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = SXNBQXU5A6;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG CADENCE_DELTA";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Delta;
+		};
+		D3LTA0002APPDELTA /* Delta */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 88B5C19D8E294F8B84DA4671 /* Cadence.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Cadence/Cadence.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = SXNBQXU5A6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Cadence/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Cadence Delta";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSAppleMusicUsageDescription = "Cadence uses Apple Music so you can play, pause, skip, and pick playlists during workouts.";
+				INFOPLIST_KEY_NSCalendarsWriteOnlyAccessUsageDescription = "Cadence can add coached plan workouts to your calendar. Cadence does not read your other events.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Cadence reads heart rate, resting heart rate, heart rate variability, sleep, energy, body mass, VO2 max, and walking and running distance from Apple Health to coach workouts and rate exertion, and your height, birth date, and sex to fill in your profile.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Cadence can save completed runs as workouts in Apple Health.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Cadence uses continuous location in the background so your run keeps tracking when the screen is locked. Choose Always for the most reliable GPS on long runs.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Cadence needs your location during workouts to record distance and pace, including while the phone is locked.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Cadence uses motion activity to improve auto-pause and movement detection during workouts.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIBackgroundModes = "audio location remote-notification";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.semperrun.app.delta;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG CADENCE_DELTA";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Delta;
+		};
+		D3LTA0003LADELTA /* Delta */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = CadenceLiveActivity/CadenceLiveActivity.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = SXNBQXU5A6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CadenceLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Cadence Delta";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.semperrun.app.delta.liveactivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Delta;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3061D73F5F9F42A690D94908 /* Build configuration list for PBXNativeTarget "CadenceLiveActivityExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A47FD15F3AB45929B3490F5 /* Debug */,
+				5CDC7A20478F4B548E62D126 /* Release */,
+				D3LTA0003LADELTA /* Delta */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A6CB5F93F6B148EE8F8D8613 /* Build configuration list for PBXProject "Cadence" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57A45882985346468076F2CB /* Debug */,
+				64D1818DCB2F490799E0859E /* Release */,
+				D3LTA0001PROJDELTA /* Delta */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C4B36382266442AE9646AFDF /* Build configuration list for PBXNativeTarget "Cadence" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D01004816434A88843C89DF /* Debug */,
+				11D642D42F584314992ADD87 /* Release */,
+				D3LTA0002APPDELTA /* Delta */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 38485AFB65E247D8A11381BB /* Project object */;
+}

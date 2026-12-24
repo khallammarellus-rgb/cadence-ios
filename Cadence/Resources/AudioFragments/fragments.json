@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "voice": "en-US-Neural2-J",
+  "sampleRateHz": 44100,
+  "targetLufs": -16.0,
+  "fragments": {
+    "digit_0": {
+      "filename": "digit_0.m4a",
+      "durationMs": 597
+    },
+    "digit_1": {
+      "filename": "digit_1.m4a",
+      "durationMs": 521
+    },
+    "digit_2": {
+      "filename": "digit_2.m4a",
+      "durationMs": 456
+    },
+    "digit_3": {
+      "filename": "digit_3.m4a",
+      "durationMs": 456
+    },
+    "digit_4": {
+      "filename": "digit_4.m4a",
+      "durationMs": 410
+    },
+    "digit_5": {
+      "filename": "digit_5.m4a",
+      "durationMs": 455
+    },
+    "digit_6": {
+      "filename": "digit_6.m4a",
+      "durationMs": 637
+    },
+    "digit_7": {
+      "filename": "digit_7.m4a",
+      "durationMs": 561
+    },
+    "digit_8": {
+      "filename": "digit_8.m4a",
+      "durationMs": 393
+    },
+    "digit_9": {
+      "filename": "digit_9.m4a",
+      "durationMs": 547
+    },
+    "kudos_01": {
+      "filename": "kudos_01.m4a",
+      "durationMs": 1490
+    },
+    "kudos_02": {
+      "filename": "kudos_02.m4a",
+      "durationMs": 915
+    },
+    "kudos_03": {
+      "filename": "kudos_03.m4a",
+      "durationMs": 1732
+    },
+    "kudos_04": {
+      "filename": "kudos_04.m4a",
+      "durationMs": 1632
+    },
+    "kudos_05": {
+      "filename": "kudos_05.m4a",
+      "durationMs": 1836
+    },
+    "kudos_06": {
+      "filename": "kudos_06.m4a",
+      "durationMs": 1681
+    },
+    "kudos_07": {
+      "filename": "kudos_07.m4a",
+      "durationMs": 1566
+    },
+    "kudos_08": {
+      "filename": "kudos_08.m4a",
+      "durationMs": 1665
+    },
+    "kudos_09": {
+      "filename": "kudos_09.m4a",
+      "durationMs": 2126
+    },
+    "kudos_10": {
+      "filename": "kudos_10.m4a",
+      "durationMs": 2300
+    },
+    "num_00": {
+      "filename": "num_00.m4a",
+      "durationMs": 597
+    },
+    "num_01": {
+      "filename": "num_01.m4a",
+      "durationMs": 521
+    },
+    "num_02": {
+      "filename": "num_02.m4a",
+      "durationMs": 456
+    },
+    "num_03": {
+      "filename": "num_03.m4a",
+      "durationMs": 456
+    },
+    "num_04": {
+      "filename": "num_04.m4a",
+      "durationMs": 410
+    },
+    "num_05": {
+      "filename": "num_05.m4a",
+      "durationMs": 455
+    },
+    "num_06": {
+      "filename": "num_06.m4a",
+      "durationMs": 637
+    },
+    "num_07": {
+      "filename": "num_07.m4a",
+      "durationMs": 561
+    },
+    "num_08": {
+      "filename": "num_08.m4a",
+      "durationMs": 393
+    },
+    "num_09": {
+      "filename": "num_09.m4a",
+      "durationMs": 547
+    },
+    "num_10": {
+      "filename": "num_10.m4a",
+      "durationMs": 505
+    },
+    "num_11": {
+      "filename": "num_11.m4a",
+      "durationMs": 595
+    },
+    "num_12": {
+      "filename": "num_12.m4a",
+      "durationMs": 532
+    },
+    "num_13": {
+      "filename": "num_13.m4a",
+      "durationMs": 703
+    },
+    "num_14": {
+      "filename": "num_14.m4a",
+      "durationMs": 720
+    },
+    "num_15": {
+      "filename": "num_15.m4a",
+      "durationMs": 720
+    },
+    "num_16": {
+      "filename": "num_16.m4a",
+      "durationMs": 830
+    },
+    "num_17": {
+      "filename": "num_17.m4a",
+      "durationMs": 882
+    },
+    "num_18": {
+      "filename": "num_18.m4a",
+      "durationMs": 650
+    },
+    "num_19": {
+      "filename": "num_19.m4a",
+      "durationMs": 793
+    },
+    "num_20": {
+      "filename": "num_20.m4a",
+      "durationMs": 526
+    },
+    "num_21": {
+      "filename": "num_21.m4a",
+      "durationMs": 845
+    },
+    "num_22": {
+      "filename": "num_22.m4a",
+      "durationMs": 835
+    },
+    "num_23": {
+      "filename": "num_23.m4a",
+      "durationMs": 863
+    },
+    "num_24": {
+      "filename": "num_24.m4a",
+      "durationMs": 838
+    },
+    "num_25": {
+      "filename": "num_25.m4a",
+      "durationMs": 853
+    },
+    "num_26": {
+      "filename": "num_26.m4a",
+      "durationMs": 972
+    },
+    "num_27": {
+      "filename": "num_27.m4a",
+      "durationMs": 901
+    },
+    "num_28": {
+      "filename": "num_28.m4a",
+      "durationMs": 769
+    },
+    "num_29": {
+      "filename": "num_29.m4a",
+      "durationMs": 870
+    },
+    "num_30": {
+      "filename": "num_30.m4a",
+      "durationMs": 418
+    },
+    "num_31": {
+      "filename": "num_31.m4a",
+      "durationMs": 802
+    },
+    "num_32": {
+      "filename": "num_32.m4a",
+      "durationMs": 779
+    },
+    "num_33": {
+      "filename": "num_33.m4a",
+      "durationMs": 790
+    },
+    "num_34": {
+      "filename": "num_34.m4a",
+      "durationMs": 768
+    },
+    "num_35": {
+      "filename": "num_35.m4a",
+      "durationMs": 780
+    },
+    "num_36": {
+      "filename": "num_36.m4a",
+      "durationMs": 883
+    },
+    "num_37": {
+      "filename": "num_37.m4a",
+      "durationMs": 816
+    },
+    "num_38": {
+      "filename": "num_38.m4a",
+      "durationMs": 695
+    },
+    "num_39": {
+      "filename": "num_39.m4a",
+      "durationMs": 806
+    },
+    "num_40": {
+      "filename": "num_40.m4a",
+      "durationMs": 445
+    },
+    "num_41": {
+      "filename": "num_41.m4a",
+      "durationMs": 798
+    },
+    "num_42": {
+      "filename": "num_42.m4a",
+      "durationMs": 791
+    },
+    "num_43": {
+      "filename": "num_43.m4a",
+      "durationMs": 799
+    },
+    "num_44": {
+      "filename": "num_44.m4a",
+      "durationMs": 790
+    },
+    "num_45": {
+      "filename": "num_45.m4a",
+      "durationMs": 796
+    },
+    "num_46": {
+      "filename": "num_46.m4a",
+      "durationMs": 920
+    },
+    "num_47": {
+      "filename": "num_47.m4a",
+      "durationMs": 840
+    },
+    "num_48": {
+      "filename": "num_48.m4a",
+      "durationMs": 726
+    },
+    "num_49": {
+      "filename": "num_49.m4a",
+      "durationMs": 806
+    },
+    "num_50": {
+      "filename": "num_50.m4a",
+      "durationMs": 491
+    },
+    "num_51": {
+      "filename": "num_51.m4a",
+      "durationMs": 853
+    },
+    "num_52": {
+      "filename": "num_52.m4a",
+      "durationMs": 823
+    },
+    "num_53": {
+      "filename": "num_53.m4a",
+      "durationMs": 847
+    },
+    "num_54": {
+      "filename": "num_54.m4a",
+      "durationMs": 801
+    },
+    "num_55": {
+      "filename": "num_55.m4a",
+      "durationMs": 836
+    },
+    "num_56": {
+      "filename": "num_56.m4a",
+      "durationMs": 955
+    },
+    "num_57": {
+      "filename": "num_57.m4a",
+      "durationMs": 867
+    },
+    "num_58": {
+      "filename": "num_58.m4a",
+      "durationMs": 749
+    },
+    "num_59": {
+      "filename": "num_59.m4a",
+      "durationMs": 855
+    },
+    "phrase_average_pace": {
+      "filename": "phrase_average_pace.m4a",
+      "durationMs": 590
+    },
+    "phrase_beginning_run": {
+      "filename": "phrase_beginning_run.m4a",
+      "durationMs": 1128
+    },
+    "phrase_distance": {
+      "filename": "phrase_distance.m4a",
+      "durationMs": 760
+    },
+    "phrase_distance_goal": {
+      "filename": "phrase_distance_goal.m4a",
+      "durationMs": 2586
+    },
+    "phrase_done": {
+      "filename": "phrase_done.m4a",
+      "durationMs": 549
+    },
+    "phrase_goal_distance": {
+      "filename": "phrase_goal_distance.m4a",
+      "durationMs": 1010
+    },
+    "phrase_halfway_mark": {
+      "filename": "phrase_halfway_mark.m4a",
+      "durationMs": 952
+    },
+    "phrase_lap": {
+      "filename": "phrase_lap.m4a",
+      "durationMs": 388
+    },
+    "phrase_milestone_prefix": {
+      "filename": "phrase_milestone_prefix.m4a",
+      "durationMs": 1431
+    },
+    "phrase_run_complete": {
+      "filename": "phrase_run_complete.m4a",
+      "durationMs": 916
+    },
+    "phrase_run_paused": {
+      "filename": "phrase_run_paused.m4a",
+      "durationMs": 932
+    },
+    "phrase_run_resumed": {
+      "filename": "phrase_run_resumed.m4a",
+      "durationMs": 707
+    },
+    "phrase_target_pace": {
+      "filename": "phrase_target_pace.m4a",
+      "durationMs": 1286
+    },
+    "phrase_time_elapsed": {
+      "filename": "phrase_time_elapsed.m4a",
+      "durationMs": 551
+    },
+    "phrase_time_goal": {
+      "filename": "phrase_time_goal.m4a",
+      "durationMs": 2085
+    },
+    "point": {
+      "filename": "point.m4a",
+      "durationMs": 475
+    },
+    "unit_kilometer": {
+      "filename": "unit_kilometer.m4a",
+      "durationMs": 703
+    },
+    "unit_kilometers": {
+      "filename": "unit_kilometers.m4a",
+      "durationMs": 860
+    },
+    "unit_mile": {
+      "filename": "unit_mile.m4a",
+      "durationMs": 523
+    },
+    "unit_miles": {
+      "filename": "unit_miles.m4a",
+      "durationMs": 685
+    },
+    "unit_minute": {
+      "filename": "unit_minute.m4a",
+      "durationMs": 440
+    },
+    "unit_minutes": {
+      "filename": "unit_minutes.m4a",
+      "durationMs": 600
+    },
+    "unit_per": {
+      "filename": "unit_per.m4a",
+      "durationMs": 443
+    },
+    "unit_second": {
+      "filename": "unit_second.m4a",
+      "durationMs": 560
+    },
+    "unit_seconds": {
+      "filename": "unit_seconds.m4a",
+      "durationMs": 697
+    }
+  }
+}

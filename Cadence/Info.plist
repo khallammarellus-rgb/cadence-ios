@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>location</string>
+		<string>remote-notification</string>
+		<string>fetch</string>
+	</array>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>com.semperrun.app.news-refresh</string>
+	</array>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+	<key>CKSharingSupported</key>
+	<true/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>DSEG7Classic-Bold.ttf</string>
+		<string>Obrazec-2.0.otf</string>
+	</array>
+	<key>NSAppleMusicUsageDescription</key>
+	<string>Cadence uses Apple Music so you can play, pause, skip, and pick playlists during workouts.</string>
+	<key>NSCalendarsWriteOnlyAccessUsageDescription</key>
+	<string>Cadence can add coached plan workouts to your calendar. Cadence does not read your other events.</string>
+	<key>CFBundleDisplayName</key>
+	<string>Cadence</string>
+	<key>CFBundleName</key>
+	<string>Cadence</string>
+	<key>StravaClientID</key>
+	<string>$(STRAVA_CLIENT_ID)</string>
+	<key>StravaClientSecret</key>
+	<string>$(STRAVA_CLIENT_SECRET)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.cadence.auth</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>cadence</string>
+				<string>semperrun</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

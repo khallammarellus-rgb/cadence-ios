@@ -1,0 +1,10 @@
+{
+  "title": "Boot Camp 5K",
+  "durationSeconds": 1800,
+  "cues": [
+    { "atSeconds": 0, "message": "Welcome to Boot Camp 5K. Find your pace." },
+    { "atSeconds": 300, "message": "First mile check — stay disciplined." },
+    { "atSeconds": 900, "message": "Halfway. Hold your line." },
+    { "atSeconds": 1500, "message": "Final push. Finish strong." }
+  ]
+}

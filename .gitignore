@@ -1,0 +1,11 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+
+# Never commit keys or local settings
+Config/Secrets.xcconfig
+Keys/
+.env
+*.p8
+*.pem
