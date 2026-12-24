@@ -573,7 +573,7 @@ struct RunLiveActivityWidget: Widget {
     }
 }
 
-/// The skin's gradient alone, with no logo or artwork (Kurt, 2026-12-24). The Always-On display drops the wash.
+/// The skin's gradient alone, with no logo or artwork. The Always-On display drops the wash.
 private struct RunLockScreenBackdrop: View {
     let palette: SkinPalette
     @Environment(\.isLuminanceReduced) private var isLuminanceReduced
