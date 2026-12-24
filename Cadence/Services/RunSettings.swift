@@ -42,9 +42,6 @@ final class RunSettings: ObservableObject {
     // Run widget
     @AppStorage("runWidgetEmergencyButton") var runWidgetEmergencyButton = false
 
-    // Appearance
-    @AppStorage("appAppearanceRaw") private var appAppearanceRaw = AppAppearance.dark.rawValue
-
     var distanceUnit: DistanceUnit {
         get { DistanceUnit(rawValue: distanceUnitRaw) ?? .miles }
         set { distanceUnitRaw = newValue.rawValue }
@@ -63,11 +60,6 @@ final class RunSettings: ObservableObject {
     var coachingMilestoneSliderIndex: Double {
         get { Double(coachingMilestone.sliderIndex) }
         set { coachingMilestone = CoachingMilestone.from(sliderIndex: Int(newValue.rounded())) }
-    }
-
-    var appAppearance: AppAppearance {
-        get { AppAppearance(rawValue: appAppearanceRaw) ?? .dark }
-        set { appAppearanceRaw = newValue.rawValue }
     }
 
     var duckMusicPercentLabel: String {

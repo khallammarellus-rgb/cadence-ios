@@ -188,9 +188,9 @@ struct RootView: View {
                     .zIndex(200)
             }
         }
-        // Views follow the App Settings theme; the window goes light under Default for a black status bar.
-        .environment(\.colorScheme, appContentScheme)
-        .preferredColorScheme(CadenceLightSkin.windowScheme(content: appContentScheme, tabsShowing: showsTabs))
+        // Views always draw dark; the window goes light under Default for a black status bar.
+        .environment(\.colorScheme, .dark)
+        .preferredColorScheme(CadenceLightSkin.windowScheme(tabsShowing: showsTabs))
         .environmentObject(runSettings)
         .environmentObject(runConfiguration)
         .environmentObject(runTracker)
@@ -274,11 +274,6 @@ struct RootView: View {
     /// True when the four tabs are on screen (mirrors the `body` branches that reach `RootPagerView`).
     private var showsTabs: Bool {
         !showLaunchScreen && !forceOnboarding && !profiles.isEmpty && authManager.isAuthenticated
-    }
-
-    /// The App Settings theme, which views draw in.
-    private var appContentScheme: ColorScheme {
-        runSettings.appAppearance == .dark ? .dark : .light
     }
 
     /// Signs out when the user has removed Cadence from their Apple Account. Never during a run, which

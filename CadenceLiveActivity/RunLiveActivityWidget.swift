@@ -1,7 +1,6 @@
 import ActivityKit
 import AppIntents
 import SwiftUI
-import UIKit
 import WidgetKit
 
 /// Colors for the Live Activity and the Home Screen widget: the member's service skin or the
@@ -22,14 +21,6 @@ struct SkinPalette {
     /// so text over them keeps its contrast.
     var wash: Color
     var washOpacity: Double
-    var mark: Mark
-
-    enum Mark {
-        /// An image with a symbol fallback.
-        case image(name: String, fallbackSymbol: String)
-        /// The CADENCE stencil "C".
-        case monogram
-    }
 
     /// `skinRaw == "cadence"` wears the brand; otherwise the service's colors. Unknown or
     /// missing values wear CADENCE rather than any one service.
@@ -58,8 +49,7 @@ struct SkinPalette {
         rank: Color(skinHex: 0xC2B280),
         action: Color(skinHex: 0xD0384B),
         wash: Color(skinHex: 0xB32134),
-        washOpacity: 0.36,
-        mark: .monogram
+        washOpacity: 0.36
     )
 
     static let marineCorps = SkinPalette(
@@ -70,8 +60,7 @@ struct SkinPalette {
         rank: Color(red: 0.93, green: 0.75, blue: 0.18),
         action: Color(skinHex: 0xCE1126),
         wash: Color(skinHex: 0xCE1126),
-        washOpacity: 0.42,
-        mark: .monogram
+        washOpacity: 0.42
     )
 
     /// Gold acts on navy, so the gold wash runs faint.
@@ -83,8 +72,7 @@ struct SkinPalette {
         rank: Color(skinHex: 0xFFD54A),
         action: Color(skinHex: 0xFFCC33),
         wash: Color(skinHex: 0xFFCC33),
-        washOpacity: 0.26,
-        mark: .monogram
+        washOpacity: 0.26
     )
 
     /// Army Black and Army Green fills; Gold sparingly.
@@ -96,8 +84,7 @@ struct SkinPalette {
         rank: Color(skinHex: 0xFFCC01),
         action: Color(skinHex: 0xFFCC01),
         wash: Color(skinHex: 0x2F372F),
-        washOpacity: 0.42,
-        mark: .monogram
+        washOpacity: 0.42
     )
 
     static let airForce = SkinPalette(
@@ -108,8 +95,7 @@ struct SkinPalette {
         rank: Color(skinHex: 0xA7B1B8),
         action: Color(skinHex: 0xA7B1B8),
         wash: Color(skinHex: 0x00308F),
-        washOpacity: 0.42,
-        mark: .monogram
+        washOpacity: 0.42
     )
 
     /// Dark Blue fills, silver rank; the silver wash runs faint.
@@ -121,8 +107,7 @@ struct SkinPalette {
         rank: Color(skinHex: 0xC0C0C0),
         action: Color(skinHex: 0xC0C0C0),
         wash: Color(skinHex: 0xC0C0C0),
-        washOpacity: 0.24,
-        mark: .monogram
+        washOpacity: 0.24
     )
 
     /// CG orange acts; a lighter CG blue ranks (#0072AF is under 4:1 on the dark ground).
@@ -134,8 +119,7 @@ struct SkinPalette {
         rank: Color(skinHex: 0x4FA6DC),
         action: Color(skinHex: 0xCF4E38),
         wash: Color(skinHex: 0xCF4E38),
-        washOpacity: 0.28,
-        mark: .monogram
+        washOpacity: 0.28
     )
 }
 
@@ -172,30 +156,6 @@ struct SkinGround: View {
                 endPoint: .bottomTrailing
             )
         }
-    }
-}
-
-/// The CADENCE stencil "C" (a heavy C with a slanted bridge cut through it, as on the app icon).
-struct CadenceStencilMark: View {
-    var color: Color
-
-    var body: some View {
-        GeometryReader { proxy in
-            let side = min(proxy.size.width, proxy.size.height)
-            ZStack {
-                Text("C")
-                    .font(.system(size: side, weight: .black).width(.condensed))
-                    .foregroundStyle(color)
-                Rectangle()
-                    .frame(width: side * 0.07, height: side * 1.1)
-                    .rotationEffect(.degrees(12))
-                    .offset(x: -side * 0.02)
-                    .blendMode(.destinationOut)
-            }
-            .compositingGroup()
-            .frame(width: proxy.size.width, height: proxy.size.height)
-        }
-        .accessibilityHidden(true)
     }
 }
 
@@ -317,7 +277,7 @@ struct RunLiveActivityWidget: Widget {
 
             VStack(alignment: .leading, spacing: 10) {
                 HStack(spacing: 6) {
-                    Label(context.state.modeLabel, systemImage: modeSymbol(mode))
+                    Text(context.state.modeLabel)
                         .font(.caption.weight(.bold))
                         .foregroundStyle(p.rank)
                         .lineLimit(1)
@@ -613,45 +573,13 @@ struct RunLiveActivityWidget: Widget {
     }
 }
 
-/// Lock screen ground plus the skin's mark bleeding off the right edge (the CADENCE stencil "C"). The Always-On display drops the wash and mark.
+/// The skin's gradient alone, with no logo or artwork (Kurt, 2026-12-24). The Always-On display drops the wash.
 private struct RunLockScreenBackdrop: View {
     let palette: SkinPalette
     @Environment(\.isLuminanceReduced) private var isLuminanceReduced
 
     var body: some View {
-        ZStack {
-            SkinGround(palette: palette, dimmed: isLuminanceReduced)
-            if !isLuminanceReduced {
-                HStack {
-                    Spacer(minLength: 0)
-                    mark
-                        .frame(width: 150, height: 150)
-                        .opacity(0.14)
-                        .offset(x: 36, y: 8)
-                }
-                .allowsHitTesting(false)
-                .accessibilityHidden(true)
-            }
-        }
-    }
-
-    @ViewBuilder
-    private var mark: some View {
-        switch palette.mark {
-        case .monogram:
-            CadenceStencilMark(color: palette.rank)
-        case .image(let name, let fallbackSymbol):
-            if UIImage(named: name) != nil {
-                Image(name)
-                    .resizable()
-                    .scaledToFit()
-            } else {
-                Image(systemName: fallbackSymbol)
-                    .resizable()
-                    .scaledToFit()
-                    .foregroundStyle(palette.rank.opacity(0.35))
-            }
-        }
+        SkinGround(palette: palette, dimmed: isLuminanceReduced)
     }
 }
 

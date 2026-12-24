@@ -32,7 +32,7 @@ struct RunLiveActivityAttributes: ActivityAttributes {
 
     public var runModeName: String
     public var runModeRaw: String
-    /// Service branch raw value for palette / watermark (must match app target).
+    /// Service branch raw value for the palette (must match app target).
     public var branchRaw: String
     /// "cadence" when the app wears the CADENCE brand skin; nil for the service skin.
     /// Optional so activities started by an older build still decode.

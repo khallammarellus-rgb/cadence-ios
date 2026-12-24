@@ -52,10 +52,10 @@ enum CadenceLightSkin {
     static var placeLabel: Color { isOn ? OnboardingTheme.charcoal.opacity(0.3) : Color.white.opacity(0.18) }
 
     /// The window's appearance. Light under Default while the tabs show turns the status bar black
-    /// over the light map; views keep `content`, the App Settings theme, through the environment.
-    /// The splash, onboarding and sign-in stay on `content`, since they are dark.
-    static func windowScheme(content: ColorScheme, tabsShowing: Bool) -> ColorScheme {
-        isOn && tabsShowing ? .light : content
+    /// over the light map; views stay dark through the environment. The splash, onboarding and sign-in
+    /// keep a dark window.
+    static func windowScheme(tabsShowing: Bool) -> ColorScheme {
+        isOn && tabsShowing ? .light : .dark
     }
 
     /// Glass for chips and round buttons: charcoal under Default so it reads on the light map.
@@ -65,25 +65,16 @@ enum CadenceLightSkin {
     }
 }
 
-/// Keeps a dark full-screen view (active run, run analysis, route planner) on the App Settings
-/// theme, so its status bar stays white while the window is light under Default.
-private struct CadenceFullScreenScheme: ViewModifier {
-    @AppStorage("appAppearanceRaw") private var appearanceRaw = AppAppearance.dark.rawValue
-
-    func body(content: Content) -> some View {
-        content.preferredColorScheme(AppAppearance(rawValue: appearanceRaw) == .light ? .light : .dark)
-    }
-}
-
 extension EnvironmentValues {
     /// True for content laid straight on the shared map (Records' sections), so headers can go charcoal.
     @Entry var cadenceOverMap = false
 }
 
 extension View {
-    /// Apply to the root of a full-screen cover's content.
+    /// Apply to the root of a full-screen cover's content (active run, run analysis, route planner), so
+    /// its status bar stays white while the window is light under Default.
     func cadenceFullScreenScheme() -> some View {
-        modifier(CadenceFullScreenScheme())
+        preferredColorScheme(.dark)
     }
 
     /// System controls (segmented pickers, search fields) on the light map draw in light appearance.

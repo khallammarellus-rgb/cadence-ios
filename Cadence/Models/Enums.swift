@@ -229,20 +229,6 @@ enum ActivitySummaryFrequency: String, CaseIterable, Identifiable, Codable {
     }
 }
 
-enum AppAppearance: String, CaseIterable, Identifiable {
-    case dark
-    case light
-
-    var id: String { rawValue }
-
-    var displayName: String {
-        switch self {
-        case .dark: "Dark Mode"
-        case .light: "Light Mode"
-        }
-    }
-}
-
 enum PaceTargetUnit: String, Codable, CaseIterable, Identifiable {
     case perMile
     case fiveK

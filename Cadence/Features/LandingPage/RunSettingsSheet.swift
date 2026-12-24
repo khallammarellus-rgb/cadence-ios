@@ -256,13 +256,6 @@ struct RunSettingsSheet: View {
 
     private var appearanceSection: some View {
         Section("Appearance") {
-            Picker("Theme", selection: $runSettings.appAppearance) {
-                ForEach(AppAppearance.allCases) { appearance in
-                    Text(appearance.displayName).tag(appearance)
-                }
-            }
-            .pickerStyle(.segmented)
-
             // Applies at once; like a branch change, the app redraws in the new colors.
             Picker("Colors", selection: skinSelection) {
                 Text(ServiceBranchStore.current.displayName).tag(CadenceSkin.service)
